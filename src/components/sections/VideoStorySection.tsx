@@ -98,7 +98,7 @@ export function VideoStorySection() {
                 onLoadedMetadata={(event) => setDuration(event.currentTarget.duration)}
                 onTimeUpdate={(event) => setCurrentTime(event.currentTarget.currentTime)}
                 onEnded={() => setIsPlaying(false)}
-                aria-label="Utsav and Co. celebration story"
+                aria-label="Good Vision Events Management celebration story"
               >
                 <source src={celebrationVideo} type="video/mp4" />
                 Your browser does not support the video element.
@@ -140,7 +140,7 @@ export function VideoStorySection() {
               </div>
             </div>
             <p className="px-1 pt-4 text-[10px] font-semibold uppercase tracking-[.18em] text-warm-ivory/50">
-              A celebration by Utsav &amp; Co.
+              A celebration by Good Vision Events Management.
             </p>
           </div>
         </div>

@@ -11,7 +11,7 @@ export interface BrandMarkProps {
 export function BrandMark({ onNavigate, tone = "default" }: BrandMarkProps) {
   const isGoodVision = BRAND_CONFIG.companyName.toLowerCase().includes("good vision");
   const displayName = isGoodVision ? "Good Vision" : BRAND_CONFIG.companyName;
-  const descriptor = isGoodVision ? "EVENT MANAGEMENT" : "EVENTS";
+  const descriptor = isGoodVision ? "EVENTS MANAGEMENT" : "EVENTS";
 
   return (
     <Link

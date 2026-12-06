@@ -21,7 +21,7 @@ All contact and submission values are intentionally empty by default. Configure 
 | `VITE_INSTAGRAM_URL` | Instagram profile link | Official profile URL only. |
 | `VITE_COMPANY_ADDRESS` | Address display | Official company address only. |
 | `VITE_MAP_EMBED_URL` | Embedded map | Use only with the verified company address. |
-| `VITE_COMPANY_NAME` | Brand name override | Optional; the sample brand name is used when omitted. |
+| `VITE_COMPANY_NAME` | Brand name override | Optional; Good Vision Events Management is used when omitted. |
 
 After adding or changing `VITE_` variables, trigger a new Vercel deployment because Vite embeds them at build time.
 

@@ -15,10 +15,13 @@ export interface BrandConfig {
 }
 
 const envValue = (value: string | undefined): string | null => value?.trim() || null;
+export const DEFAULT_COMPANY_NAME = "Good Vision Events Management";
+
+const configuredCompanyName = envValue(import.meta.env.VITE_COMPANY_NAME) || DEFAULT_COMPANY_NAME;
 
 export const BRAND_CONFIG: BrandConfig = {
-  companyName: envValue(import.meta.env.VITE_COMPANY_NAME) || "Utsav & Co. Events",
-  isSamplePlaceholder: !envValue(import.meta.env.VITE_COMPANY_NAME),
+  companyName: configuredCompanyName,
+  isSamplePlaceholder: false,
   primaryRegion: "Maharashtra",
   serviceCities: ["Pune", "Mumbai", "Nashik", "Nagpur"],
   supportedLanguages: ["en", "mr", "hi"],

@@ -2,7 +2,7 @@ import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { ROUTES } from "@/lib/routes";
-import { BRAND_CONFIG } from "@/lib/brand";
+import { BRAND_CONFIG, DEFAULT_COMPANY_NAME } from "@/lib/brand";
 
 const SEO_ROUTE_KEYS = {
   [ROUTES.home]: "home",
@@ -37,11 +37,11 @@ export function SeoManager() {
     const routeKey = SEO_ROUTE_KEYS[pathname as keyof typeof SEO_ROUTE_KEYS] || "notFound";
     const locale = "en";
     const title = t(`seo.${routeKey}.title`).replace(
-      "Utsav & Co. Events",
+      DEFAULT_COMPANY_NAME,
       BRAND_CONFIG.companyName,
     );
     const description = t(`seo.${routeKey}.description`).replace(
-      "Utsav & Co. Events",
+      DEFAULT_COMPANY_NAME,
       BRAND_CONFIG.companyName,
     );
 

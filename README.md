@@ -1,8 +1,8 @@
-# Good Vision Event Management Website
+# Good Vision Events Management Website
 
 Premium English-language Indian event-management website built with React, TypeScript, Vite, Tailwind CSS, Motion, GSAP, and i18next.
 
-The project currently uses the brand name **Good Vision Event Management**. Portfolio projects, locations, photographs, and planning content are managed through the project content and configuration files.
+The project currently uses the brand name **Good Vision Events Management**. Portfolio projects, locations, photographs, and planning content are managed through the project content and configuration files.
 
 ## 1. Main features
 
@@ -102,7 +102,7 @@ VITE_ENQUIRY_ENDPOINT=
 
 | Variable | Purpose | Behavior when empty |
 | --- | --- | --- |
-| `VITE_COMPANY_NAME` | Company name shown in the brand mark and footer | Uses the sample brand fallback |
+| `VITE_COMPANY_NAME` | Company name shown in the brand mark and footer | Uses Good Vision Events Management when empty |
 | `VITE_COMPANY_PHONE` | Phone display and phone link | Shows a not-configured message |
 | `VITE_COMPANY_EMAIL` | Email display and email link | Shows a not-configured message |
 | `VITE_INSTAGRAM_URL` | Instagram profile link | Shows a not-configured message |
