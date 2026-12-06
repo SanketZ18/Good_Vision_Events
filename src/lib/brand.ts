@@ -17,7 +17,7 @@ export interface BrandConfig {
 const envValue = (value: string | undefined): string | null => value?.trim() || null;
 export const DEFAULT_COMPANY_NAME = "Good Vision Events Management";
 const DEFAULT_COMPANY_ADDRESS = "Jejuri, Maharashtra 412303, India";
-const DEFAULT_MAP_EMBED_URL = "https://www.openstreetmap.org/export/embed.html?bbox=74.10%2C18.21%2C74.22%2C18.34&layer=mapnik&marker=18.2780997%2C74.1612194";
+const DEFAULT_MAP_EMBED_URL = "https://www.google.com/maps?q=18.2780997,74.1612194&z=13&output=embed";
 const DEFAULT_MAP_LINK_URL = "https://maps.app.goo.gl/ESJ3Pkh65LTDjyik9";
 
 const configuredCompanyName = envValue(import.meta.env.VITE_COMPANY_NAME) || DEFAULT_COMPANY_NAME;
