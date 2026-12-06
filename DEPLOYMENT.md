@@ -19,8 +19,8 @@ All contact and submission values are intentionally empty by default. Configure 
 | `VITE_COMPANY_PHONE` | Phone display | Official phone number only. |
 | `VITE_COMPANY_EMAIL` | Email display | Official enquiry email only. |
 | `VITE_INSTAGRAM_URL` | Instagram profile link | Official profile URL only. |
-| `VITE_COMPANY_ADDRESS` | Address display | Official company address only. |
-| `VITE_MAP_EMBED_URL` | Embedded map | Use only with the verified company address. |
+| `VITE_COMPANY_ADDRESS` | Address display | Optional override; defaults to the supplied Good Vision address. |
+| `VITE_MAP_EMBED_URL` | Embedded map | Optional override; defaults to the supplied Good Vision map. |
 | `VITE_COMPANY_NAME` | Brand name override | Optional; Good Vision Events Management is used when omitted. |
 
 After adding or changing `VITE_` variables, trigger a new Vercel deployment because Vite embeds them at build time.
