@@ -18,6 +18,10 @@ const envValue = (value: string | undefined): string | null => value?.trim() || 
 export const DEFAULT_COMPANY_NAME = "Good Vision Events Management";
 
 const configuredCompanyName = envValue(import.meta.env.VITE_COMPANY_NAME) || DEFAULT_COMPANY_NAME;
+const configuredEnquiryEndpoint = envValue(import.meta.env.VITE_ENQUIRY_ENDPOINT);
+const enquiryEndpoint = configuredEnquiryEndpoint?.includes("docs.google.com/spreadsheets/")
+  ? null
+  : configuredEnquiryEndpoint;
 
 export const BRAND_CONFIG: BrandConfig = {
   companyName: configuredCompanyName,
@@ -25,7 +29,7 @@ export const BRAND_CONFIG: BrandConfig = {
   primaryRegion: "Maharashtra",
   serviceCities: ["Pune", "Mumbai", "Nashik", "Nagpur"],
   supportedLanguages: ["en", "mr", "hi"],
-  enquiryEndpoint: envValue(import.meta.env.VITE_ENQUIRY_ENDPOINT),
+  enquiryEndpoint,
   whatsappNumber: envValue(import.meta.env.VITE_WHATSAPP_NUMBER),
   companyPhone: envValue(import.meta.env.VITE_COMPANY_PHONE),
   companyEmail: envValue(import.meta.env.VITE_COMPANY_EMAIL),

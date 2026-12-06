@@ -1006,7 +1006,7 @@
       "submitting": "Sending enquiry…",
       "success": "Your enquiry was submitted successfully. The configured enquiry service accepted the request.",
       "failure": "The enquiry service could not accept this request. Please try again or use the configured contact option.",
-      "notConfigured": "This form is not connected yet. Configure VITE_ENQUIRY_ENDPOINT before accepting enquiries.",
+      "notConfigured": "This form is not connected yet. Deploy the Google Apps Script and set VITE_ENQUIRY_ENDPOINT to its /exec URL before accepting enquiries.",
       "fields": {
         "name": { "label": "Name", "placeholder": "Your full name" },
         "phone": { "label": "Indian phone number", "placeholder": "+91 followed by 10 digits" },
