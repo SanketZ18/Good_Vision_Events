@@ -14,9 +14,16 @@ const HEADERS = [
 ];
 
 function doPost(event) {
+  const lock = LockService.getScriptLock();
+
   try {
+    lock.waitLock(10000);
     const data = readPayload_(event);
     const sheet = SpreadsheetApp.openById(SPREADSHEET_ID).getSheets()[0];
+
+    if (!data.name || !data.phone || !data.email) {
+      throw new Error("Name, phone, and email are required.");
+    }
 
     if (sheet.getLastRow() === 0) {
       sheet.appendRow(HEADERS);
@@ -38,6 +45,8 @@ function doPost(event) {
     return jsonResponse_({ ok: true });
   } catch (error) {
     return jsonResponse_({ ok: false, error: String(error) });
+  } finally {
+    if (lock.hasLock()) lock.releaseLock();
   }
 }
 

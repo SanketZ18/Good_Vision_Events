@@ -14,7 +14,7 @@ All contact and submission values are intentionally empty by default. Configure 
 
 | Variable | Required for | Notes |
 | --- | --- | --- |
-| `VITE_ENQUIRY_ENDPOINT` | Form submission | HTTPS endpoint that accepts the JSON enquiry payload. The form will not claim success without it. |
+| `VITE_ENQUIRY_ENDPOINT` | Form submission | Google Apps Script `/exec` URL that accepts the enquiry form payload. The form will not claim success without it. |
 | `VITE_WHATSAPP_NUMBER` | WhatsApp CTA | Verified Indian WhatsApp number with country code (`91` plus 10 digits); malformed values are ignored. |
 | `VITE_COMPANY_PHONE` | Phone display | Official phone number only. |
 | `VITE_COMPANY_EMAIL` | Email display | Official enquiry email only. |
@@ -25,7 +25,7 @@ All contact and submission values are intentionally empty by default. Configure 
 
 After adding or changing `VITE_` variables, trigger a new Vercel deployment because Vite embeds them at build time.
 
-The current workspace `.env` contains the supplied Good Vision email and Instagram profile, plus temporary phone/WhatsApp values that should be replaced before production deployment. Deploy `google-apps-script/Code.gs` as a Google Apps Script Web app and set its `/exec` URL as `VITE_ENQUIRY_ENDPOINT` before enabling live enquiries.
+The current workspace `.env` contains the supplied Good Vision email and Instagram profile, plus temporary phone/WhatsApp values that should be replaced before production deployment. Deploy `google-apps-script/Code.gs` as a Google Apps Script Web app for the supplied spreadsheet, set its `/exec` URL as `VITE_ENQUIRY_ENDPOINT`, and rebuild before enabling live enquiries. See [google-apps-script/README.md](google-apps-script/README.md) for the one-time setup.
 
 Never commit `.env`, credential JSON files, private keys, certificates, or `.clasp.json`. The repository `.gitignore` is configured to exclude these files; commit only `.env.example` with blank values.
 

@@ -169,24 +169,27 @@ export function ContactPage() {
     submissionControllerRef.current = controller;
 
     try {
+      const payload = new URLSearchParams({
+        ...form,
+        name: form.name.trim(),
+        phone: form.phone.trim(),
+        email: form.email.trim(),
+        eventLocation: form.eventLocation.trim(),
+        requirements: form.requirements.trim(),
+      });
+
       const response = await fetch(BRAND_CONFIG.enquiryEndpoint, {
         method: "POST",
         headers: {
           Accept: "application/json",
-          "Content-Type": "application/json",
         },
         signal: controller.signal,
-        body: JSON.stringify({
-          ...form,
-          name: form.name.trim(),
-          phone: form.phone.trim(),
-          email: form.email.trim(),
-          eventLocation: form.eventLocation.trim(),
-          requirements: form.requirements.trim(),
-        }),
+        body: payload,
       });
 
       if (!response.ok) throw new Error(`Enquiry request failed with ${response.status}`);
+      const result = (await response.json()) as { ok?: boolean; error?: string };
+      if (result.ok !== true) throw new Error(result.error || "The enquiry service rejected this request.");
 
       setSubmissionState("success");
       setForm(EMPTY_CONTACT_FORM);
