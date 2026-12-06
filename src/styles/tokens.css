@@ -1,0 +1,85 @@
+/* Approved Brand Design Tokens — Indian Event Management */
+
+:root {
+  /* 1. Approved Brand Color System */
+  --color-royal-maroon: #4a1025;
+  --color-royal-green: #2b0716;
+  --color-terracotta: #d7a43b;
+  --color-warm-peach: #f0dfb8;
+  --color-warm-ivory: #fcfaf2;
+  --color-pure-white: #ffffff;
+  --color-deep-charcoal: #260912;
+
+  /* 2. Semantic Surface & Text Tokens (Light-First Editorial System) */
+  --bg-page: var(--color-warm-ivory);
+  --bg-surface: var(--color-pure-white);
+  --bg-accent-soft: rgba(245, 210, 179, 0.35);
+  --bg-maroon-tint: rgba(74, 16, 37, 0.06);
+  --bg-green-tint: rgba(43, 7, 22, 0.06);
+
+  --text-primary: var(--color-deep-charcoal);
+  --text-secondary: rgba(38, 9, 18, 0.78);
+  --text-muted: rgba(38, 9, 18, 0.62);
+  --text-on-brand: var(--color-warm-ivory);
+
+  --brand-primary: var(--color-royal-maroon);
+  --brand-primary-hover: #350a1a;
+  --brand-secondary: var(--color-royal-green);
+  --brand-secondary-hover: #1b040d;
+  --brand-supporting: var(--color-terracotta);
+  --brand-highlight: var(--color-warm-peach);
+
+  --border-subtle: rgba(38, 9, 18, 0.12);
+  --border-strong: rgba(38, 9, 18, 0.24);
+  --border-brand: rgba(74, 16, 37, 0.28);
+
+  /* 3. Typography Tokens */
+  --font-heading: "Playfair Display", Georgia, serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Fluid Editorial Scale */
+  --text-hero: clamp(2.35rem, 4.5vw + 1rem, 4.75rem);
+  --text-h1: clamp(2rem, 3.4vw + 0.85rem, 3.75rem);
+  --text-h2: clamp(1.65rem, 2.2vw + 0.75rem, 2.75rem);
+  --text-h3: clamp(1.25rem, 1.2vw + 0.65rem, 1.75rem);
+  --text-body-lg: 1.125rem;
+  --text-body: 1rem;
+  --text-small: 0.875rem;
+  --text-caption: 0.75rem;
+
+  /* Leading & Tracking */
+  --leading-display: 1.08;
+  --leading-heading: 1.18;
+  --leading-body: 1.65;
+  --tracking-editorial: -0.015em;
+  --tracking-kicker: 0.14em;
+
+  /* 4. Layout, Spacing & Elevation */
+  --container-max: 100%;
+  --gutter-mobile: 1.25rem;
+  --gutter-desktop: 1.5rem;
+  --section-space-sm: 3.5rem;
+  --section-space-md: 5rem;
+  --section-space-lg: 6.5rem;
+
+  --radius-sm: 0.375rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.25rem;
+  --radius-pill: 9999px;
+
+  --shadow-soft: 0 10px 30px -12px rgba(38, 9, 18, 0.16);
+  --shadow-card: 0 18px 42px -18px rgba(38, 9, 18, 0.2);
+
+  /* 5. Motion Timings */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 320ms;
+  --duration-slow: 550ms;
+
+  /* 6. Responsive Breakpoints (Reference) */
+  --bp-sm: 640px;
+  --bp-md: 768px;
+  --bp-lg: 1024px;
+  --bp-xl: 1280px;
+  --bp-2xl: 1536px;
+}

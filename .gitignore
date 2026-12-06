@@ -1,0 +1,39 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+
+# Local environment configuration
+.env
+.env.*
+!.env.example
+*.local
+*.local.*
+
+# Credentials, certificates, and private key material
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+credentials*.json
+service-account*.json
+google-credentials*.json
+secrets/
+credentials/
+
+# Google Apps Script local deployment metadata
+**/.clasp.json
+
+# Logs and local tooling output
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json

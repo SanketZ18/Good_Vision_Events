@@ -1,0 +1,39 @@
+# Vercel deployment checklist
+
+## Build
+
+- Framework preset: Vite
+- Build command: `npm run build`
+- Output directory: `dist`
+- Install command: `npm install`
+- SPA route fallback is configured in `vercel.json`.
+
+## Environment variables
+
+All contact and submission values are intentionally empty by default. Configure only verified production values in Vercel Project Settings:
+
+| Variable | Required for | Notes |
+| --- | --- | --- |
+| `VITE_ENQUIRY_ENDPOINT` | Form submission | HTTPS endpoint that accepts the JSON enquiry payload. The form will not claim success without it. |
+| `VITE_WHATSAPP_NUMBER` | WhatsApp CTA | Verified Indian WhatsApp number with country code (`91` plus 10 digits); malformed values are ignored. |
+| `VITE_COMPANY_PHONE` | Phone display | Official phone number only. |
+| `VITE_COMPANY_EMAIL` | Email display | Official enquiry email only. |
+| `VITE_INSTAGRAM_URL` | Instagram profile link | Official profile URL only. |
+| `VITE_COMPANY_ADDRESS` | Address display | Official company address only. |
+| `VITE_MAP_EMBED_URL` | Embedded map | Use only with the verified company address. |
+| `VITE_COMPANY_NAME` | Brand name override | Optional; the sample brand name is used when omitted. |
+
+After adding or changing `VITE_` variables, trigger a new Vercel deployment because Vite embeds them at build time.
+
+The current workspace `.env` contains the supplied Good Vision email and Instagram profile, plus temporary phone/WhatsApp values that should be replaced before production deployment. Deploy `google-apps-script/Code.gs` as a Google Apps Script Web app and set its `/exec` URL as `VITE_ENQUIRY_ENDPOINT` before enabling live enquiries.
+
+Never commit `.env`, credential JSON files, private keys, certificates, or `.clasp.json`. The repository `.gitignore` is configured to exclude these files; commit only `.env.example` with blank values.
+
+## Verification after deployment
+
+1. Open all nine routes directly and through internal navigation.
+2. Confirm the production domain serves `/about`, `/services`, `/themes`, `/packages`, `/portfolio`, `/testimonials`, `/blog`, and `/contact` through the SPA fallback.
+3. Confirm the interface remains English-only and no language selector is displayed.
+4. Submit the contact form only after the real enquiry endpoint is configured; verify the receiving service independently.
+5. Verify WhatsApp, phone, email, address, and map values against the official supplied details.
+6. Check browser console, keyboard navigation, responsive layouts, and Lighthouse results in the deployed environment.

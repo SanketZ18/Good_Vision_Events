@@ -1,0 +1,1128 @@
+{
+  "common": {
+    "skipToContent": "Skip to main content",
+    "sampleTag": "Event concept",
+    "sampleDisclaimer": "Thoughtful planning and meaningful details for every occasion.",
+    "planYourEvent": "Enquire Now",
+    "exploreServices": "Explore Services",
+    "backToHome": "Back to Home",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "primaryNavLabel": "Primary navigation",
+    "mobileNavLabel": "Mobile navigation",
+    "loading": "Loading page…"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services & Packages",
+    "themes": "Event Themes",
+    "packages": "Packages",
+    "portfolio": "Portfolio",
+    "testimonials": "Testimonials",
+    "blog": "Journal",
+    "contact": "Contact Us"
+  },
+  "footer": {
+    "tagline": "We plan weddings, family events, and company events across Maharashtra.",
+    "navigationHeading": "Explore",
+    "specialtiesHeading": "Celebration Focus",
+    "connectHeading": "Maharashtra Desk",
+    "servingAcross": "Serving across {{region}}:",
+    "whatsappCta": "WhatsApp Enquiry",
+    "whatsappUnconfigured": "Direct enquiry available on Contact page",
+    "contactNotConfigured": "Contact detail not configured",
+    "instagramLabel": "Instagram · @goodvision.events",
+    "rights": "Thoughtful planning for meaningful occasions.",
+    "specialtyLinks": {
+      "weddings": "Wedding & Sakharpuda Planning",
+      "ceremonies": "Traditional & Family Functions",
+      "themes": "Haldi, Mehendi & Sangeet Themes",
+      "corporate": "Corporate & Cultural Events"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Event Management · Pune",
+      "title": "Creating unforgettable moments, one event at a time",
+      "subtitle": "Full-service event management for corporate, social, and private celebrations.",
+      "primaryCta": "Start Planning",
+      "secondaryCta": "Explore Services",
+      "imageAlt": "Traditional Maharashtrian wedding mandap with carved wooden pillars, banana leaves, jasmine garlands, brass samai lamps, and warm ivory silk antarpat",
+      "imageCaption": "Traditional Maharashtrian Mandap & Antarpat Styling",
+      "highlights": {
+        "maharashtra": "Pune, Mumbai, Nashik & Nagpur",
+        "customPackages": "Essential, Premium & Royal Tiers",
+        "endToEnd": "Decor, Hospitality & Logistics"
+      }
+    },
+    "services": {
+      "kicker": "Services Preview",
+      "title": "Event Planning Made Simple",
+      "subtitle": "Choose the help you need. We manage the details from the first idea to the final guest.",
+      "viewAllCta": "View All 8 Categories",
+      "items": {
+        "weddings": {
+          "title": "Wedding Planning & Management",
+          "description": "End-to-end coordination for Maharashtrian and pan-Indian weddings, Sakharpuda, mandap setup, and warm guest hospitality.",
+          "meta": "Full Planning • Destination • Reception"
+        },
+        "traditional": {
+          "title": "Traditional & Family Functions",
+          "description": "Respectful planning for Dohale Jevan, Barse naming ceremonies, Munj thread ceremonies, and Griha Pravesh rituals.",
+          "meta": "Dohale Jevan • Barse • Munj • Puja"
+        },
+        "prewedding": {
+          "title": "Engagement & Pre-Wedding",
+          "description": "Cohesive styling and entertainment for Roka, ring ceremonies, Haldi mornings, Mehendi lounges, and Sangeet nights.",
+          "meta": "Sakharpuda • Haldi • Mehendi • Sangeet"
+        },
+        "birthdays": {
+          "title": "Birthdays & Anniversaries",
+          "description": "Memorable themes for first birthdays, milestone gatherings, surprise celebrations, and Silver or Golden Jubilees.",
+          "meta": "First Birthday • Milestone • Jubilees"
+        },
+        "corporate": {
+          "title": "Corporate & Institutional",
+          "description": "Structured stage design, AV production, conferences, annual awards nights, dealer meets, and college festivals.",
+          "meta": "Conferences • Awards • Launches"
+        },
+        "festivals": {
+          "title": "Festival & Cultural Programmes",
+          "description": "Authentic decor, sound, and crowd coordination for Ganesh Chaturthi, Navratri Garba, Diwali, and community events.",
+          "meta": "Ganeshotsav • Navratri • Diwali"
+        }
+      }
+    },
+    "advantages": {
+      "kicker": "Why Families Trust Us",
+      "title": "Why Choose Us",
+      "subtitle": "Clear plans, creative ideas, and calm event-day support.",
+      "statOneValue": "3 Tiers",
+      "statOneLabel": "Essential, Premium & Royal (Sample)",
+      "statTwoValue": "4+ Cities",
+      "statTwoLabel": "Across Maharashtra (Sample)",
+      "items": {
+        "cultural": {
+          "title": "Rooted in Indian Traditions",
+          "description": "Deep familiarity with Maharashtrian muhurat timelines, antarpat rituals, puja essentials, and multi-community customs."
+        },
+        "transparent": {
+          "title": "Transparent Budgeting",
+          "description": "Itemized estimates with clear inclusions for decor, catering coordination, photography, and sound — with no hidden surprises."
+        },
+        "endToEnd": {
+          "title": "Single-Point Event Solutions",
+          "description": "Mandap florals, stage production, LED, lighting, invitations, and venue logistics managed under one dedicated team."
+        },
+        "hospitality": {
+          "title": "Warm Guest Hospitality",
+          "description": "Thoughtful RSVP tracking, accommodation coordination, airport/station transfers, and welcoming on-ground hosts."
+        }
+      }
+    },
+    "themes": {
+      "kicker": "Featured Themes",
+      "title": "Choose a Theme You Love",
+      "subtitle": "Browse ideas for colours, flowers, lighting, and decor.",
+      "viewAllCta": "Browse All Themes",
+      "cardCta": "Explore Theme",
+      "items": {
+        "courtyard": {
+          "title": "Heritage Stone Courtyard",
+          "category": "Royal Reception",
+          "description": "Basalt stone arches illuminated by brass lanterns, ivory tufted seating, and lush crimson-and-ivory floral backdrops.",
+          "imageAlt": "Evening courtyard wedding reception stage with ivory sofa, floral backdrop, and brass lanterns"
+        },
+        "haldi": {
+          "title": "Sunlit Marigold Courtyard",
+          "category": "Haldi & Mehendi",
+          "description": "Layered marigold walls, cane swing seating, brass urlis with floating petals, and breathable ivory canopies.",
+          "imageAlt": "Indian Haldi decor with marigold flower wall, cane swing, and brass urli bowls"
+        },
+        "sangeet": {
+          "title": "Royal Emerald & Maroon Sangeet",
+          "category": "Sangeet Night",
+          "description": "Warm amber canopy lights, maroon floral stage arches, polished dance floor, and plush emerald lounge seating.",
+          "imageAlt": "Indian Sangeet evening courtyard with wooden dance floor, fairy lights, and maroon floral arch"
+        }
+      }
+    },
+    "portfolio": {
+      "kicker": "Portfolio Preview",
+      "title": "See Our Event Ideas",
+      "subtitle": "Browse sample setups and see how a space can change.",
+      "viewAllCta": "View Full Portfolio",
+      "items": {
+        "floral": {
+          "title": "Lotus & Rajnigandha Morning Mandap",
+          "category": "Traditional Wedding",
+          "location": "Pune, Maharashtra (Sample)",
+          "guestScale": "350 Guests (Sample)",
+          "summary": "Hand-strung pink lotus buds, tuberose garlands, and crimson rose accents tailored for an intimate morning muhurat.",
+          "imageAlt": "Fresh pink lotus buds and white tuberose floral garlands hanging at an Indian wedding venue"
+        },
+        "banquet": {
+          "title": "Grand Chandelier Reception Dining",
+          "category": "Wedding Reception",
+          "location": "Mumbai, Maharashtra (Sample)",
+          "guestScale": "600 Guests (Sample)",
+          "summary": "Layered table linen styling, fresh floral centerpieces, and warm chandelier ambiance for multi-course family hospitality.",
+          "imageAlt": "Spacious indoor Indian wedding banquet hall with round draped dining tables and chandeliers"
+        },
+        "festival": {
+          "title": "Deepotsav & Cultural Courtyard",
+          "category": "Festival Celebration",
+          "location": "Nagpur, Maharashtra (Sample)",
+          "guestScale": "250 Guests (Sample)",
+          "summary": "Handcrafted floral rangoli artistry and warm earthen diya lighting welcoming guests for an evening cultural gathering.",
+          "imageAlt": "Traditional colourful Indian floral rangoli illuminated by a lit earthen diya lamp"
+        }
+      }
+    },
+    "beforeAfter": {
+      "kicker": "Venue Transformation",
+      "title": "See the Change Before and After Setup",
+      "subtitle": "Move the slider to see the space before and after setup.",
+      "viewMoreCta": "See More Transformations",
+      "beforeLabel": "Before Setup",
+      "afterLabel": "After Transformation",
+      "beforeAlt": "Empty undecorated indoor banquet hall with bare cream walls and coffered ceiling",
+      "afterAlt": "Transformed indoor banquet hall with warm ivory and dark green stage backdrop, lighting, and dressed dining tables",
+      "sliderAriaLabel": "Before and after venue decoration comparison slider",
+      "instruction": "Tip: Drag horizontally or focus the slider and press Left / Right arrow keys."
+    },
+    "testimonials": {
+      "kicker": "Client Stories (Sample)",
+      "title": "Words from Families & Hosts",
+      "subtitle": "Sample client feedback illustrating the warmth, punctuality, and clarity we strive to deliver at every event.",
+      "viewAllCta": "Read All Reviews",
+      "prevLabel": "Previous testimonial",
+      "nextLabel": "Next testimonial",
+      "items": {
+        "kulkarni": {
+          "quote": "From the morning Sakharpuda to our daughter's traditional Maharashtrian pheras, every ritual flowed smoothly on time while our elders felt completely cared for.",
+          "clientLabel": "Kulkarni Family (Sample Review)",
+          "eventType": "Two-Day Traditional Wedding",
+          "city": "Pune, Maharashtra"
+        },
+        "deshmukh": {
+          "quote": "Their transparent budget breakdown helped us balance our Haldi decor and reception lighting without unexpected costs. Guests are still complimenting the marigold courtyard.",
+          "clientLabel": "Deshmukh & Patil Families (Sample Review)",
+          "eventType": "Haldi, Sangeet & Reception",
+          "city": "Nashik, Maharashtra"
+        },
+        "mehta": {
+          "quote": "We needed a poised corporate awards evening for 400 delegates. The stage backdrop, sound clarity, and hospitality desk ran with remarkable discipline.",
+          "clientLabel": "Sahyadri Tech Conclave (Sample Review)",
+          "eventType": "Annual Corporate Awards",
+          "city": "Mumbai, Maharashtra"
+        }
+      }
+    },
+    "cta": {
+      "kicker": "Start Planning in {{region}}",
+      "title": "Ready to Plan Your Event?",
+      "subtitle": "Tell us what you need. We will help you choose the right service and next step.",
+      "primaryCta": "Request a Consultation",
+      "secondaryCta": "Compare Packages"
+    }
+  },
+  "servicesPage": {
+    "hero": {
+      "kicker": "Services & Packages",
+      "title": "Everything You Need for Your Event",
+      "subtitle": "Choose one service or ask us to manage the complete event from start to finish."
+    },
+    "categories": {
+      "kicker": "Eight Specialized Categories",
+      "title": "Services for Every Occasion",
+      "subtitle": "Explore services for weddings, family events, company events, festivals, and destination celebrations.",
+      "filterAriaLabel": "Filter event categories by segment",
+      "cardCta": "Enquire for this category",
+      "filters": {
+        "all": "All 8 Categories",
+        "weddingsFamily": "Weddings & Family",
+        "corporateCultural": "Corporate, College & Cultural"
+      },
+      "items": {
+        "weddings": {
+          "title": "Wedding Planning and Management",
+          "summary": "Seamless coordination of every ritual, vendor, and hospitality touchpoint from first engagement to reception.",
+          "imageAlt": "Traditional Maharashtrian wedding mandap with carved wooden pillars and jasmine garlands",
+          "list": {
+            "complete": "Complete wedding planning",
+            "traditional": "Traditional Indian weddings",
+            "destination": "Destination weddings",
+            "sakharpuda": "Engagement and Sakharpuda",
+            "haldiMehendi": "Haldi and Mehendi",
+            "sangeet": "Sangeet ceremonies",
+            "ceremonyReception": "Wedding ceremony and reception",
+            "hospitality": "Guest coordination and hospitality"
+          }
+        },
+        "birthdays": {
+          "title": "Birthday and Anniversary Celebrations",
+          "summary": "Warm, personalized milestone gatherings for children, parents, and multi-generation family celebrations.",
+          "imageAlt": "Candlelit celebration cake table prepared for a milestone birthday or anniversary",
+          "list": {
+            "kids": "Kids' birthday parties",
+            "firstBirthday": "First birthday celebrations",
+            "milestone": "Milestone birthdays",
+            "surprise": "Surprise parties",
+            "anniversary": "Wedding anniversaries",
+            "jubilee": "Silver and Golden Jubilee celebrations"
+          }
+        },
+        "traditional": {
+          "title": "Traditional and Family Functions",
+          "summary": "Culturally attentive arrangements respecting Maharashtrian and pan-Indian family customs and puja protocols.",
+          "imageAlt": "Fresh pink lotus buds and white tuberose garlands arranged for a traditional family ceremony",
+          "list": {
+            "dohale": "Dohale Jevan / Baby Shower",
+            "barse": "Naming Ceremony / Barse",
+            "munj": "Munj / Thread Ceremony",
+            "grihaPravesh": "Griha Pravesh",
+            "religious": "Religious and cultural celebrations",
+            "familyGetTogether": "Family get-togethers"
+          }
+        },
+        "prewedding": {
+          "title": "Engagement and Pre-Wedding Events",
+          "summary": "Cohesive decor palettes and lively family coordination leading up to the wedding day.",
+          "imageAlt": "Sunlit marigold floral wall and cane swing arranged for a pre-wedding Haldi ceremony",
+          "list": {
+            "ring": "Ring ceremonies",
+            "roka": "Roka ceremonies",
+            "sakharpuda": "Sakharpuda",
+            "couple": "Couple celebrations",
+            "preWedding": "Pre-wedding events"
+          }
+        },
+        "corporate": {
+          "title": "Corporate Events",
+          "summary": "Disciplined stage production, brand presentation, and attendee logistics for Maharashtra businesses.",
+          "imageAlt": "Corporate conference stage seating with fresh floral centerpiece and warm lighting",
+          "list": {
+            "conferences": "Conferences",
+            "annual": "Annual functions",
+            "awards": "Award ceremonies",
+            "launches": "Product launches",
+            "exhibitions": "Business exhibitions",
+            "dealerMeets": "Dealer meets"
+          }
+        },
+        "college": {
+          "title": "College and Institutional Events",
+          "summary": "Safe, energetic, and well-scheduled campus productions for schools, colleges, and universities.",
+          "imageAlt": "Evening courtyard stage with fairy lights, floral arches, and wooden performance floor",
+          "list": {
+            "annualGathering": "Annual gatherings",
+            "freshersFarewell": "Freshers and farewell parties",
+            "culturalFest": "Cultural festivals",
+            "graduation": "Graduation ceremonies",
+            "schoolFunctions": "School functions"
+          }
+        },
+        "festivals": {
+          "title": "Festival and Cultural Celebrations",
+          "summary": "Community-minded festive setups honoring devotion, music, lighting, and crowd safety.",
+          "imageAlt": "Fresh orange marigold flower garlands prepared for Indian festival celebrations",
+          "list": {
+            "ganesh": "Ganesh Chaturthi",
+            "navratri": "Navratri and Garba",
+            "diwali": "Diwali celebrations",
+            "dahiHandi": "Dahi Handi",
+            "community": "Community and cultural programmes"
+          }
+        },
+        "destination": {
+          "title": "Destination and Luxury Events",
+          "summary": "Turnkey multi-day celebration management at resorts and heritage venues across Maharashtra and beyond.",
+          "imageAlt": "Heritage lakeside palace courtyard illuminated for a luxury destination celebration",
+          "list": {
+            "weddings": "Destination weddings",
+            "resort": "Resort celebrations",
+            "multiDay": "Multi-day event management",
+            "travelStay": "Guest accommodation and travel coordination"
+          }
+        }
+      }
+    },
+    "solutions": {
+      "kicker": "Complete Event Solutions",
+      "title": "One Team for the Important Details",
+      "subtitle": "Add the services you need or ask for complete event management.",
+      "items": {
+        "stage": {
+          "title": "Decoration & Stage Setup",
+          "description": "Custom stage architecture, backdrops, and thematic lounge styling."
+        },
+        "mandap": {
+          "title": "Mandap Decoration",
+          "description": "Traditional wooden, floral, or contemporary mandap structures."
+        },
+        "floral": {
+          "title": "Floral Decoration",
+          "description": "Fresh marigold, mogra, rose, and lotus arrangements."
+        },
+        "catering": {
+          "title": "Catering Coordination",
+          "description": "Traditional pangat, regional menus, and live buffet management."
+        },
+        "photography": {
+          "title": "Photography & Videography",
+          "description": "Candid storytelling, ritual coverage, and cinematic films."
+        },
+        "entertainment": {
+          "title": "DJ & Entertainment",
+          "description": "Sangeet soundtracks, folk artists, emcees, and dhol-tasha."
+        },
+        "sound": {
+          "title": "Sound & Lighting",
+          "description": "Balanced acoustics, ambient uplighting, and stage washes."
+        },
+        "led": {
+          "title": "LED Screens & Production",
+          "description": "High-clarity LED backdrops, live feeds, and AV cueing."
+        },
+        "invitations": {
+          "title": "Invitations & Guest Management",
+          "description": "Digital invites, RSVP tracking, and welcome desk coordination."
+        },
+        "venue": {
+          "title": "Venue Selection & Logistics",
+          "description": "Lawns, banquets, resorts, parking flow, and power backup."
+        }
+      }
+    },
+    "packages": {
+      "kicker": "Customizable Packages",
+      "title": "Packages That Fit Your Needs",
+      "subtitle": "Choose a starting package and adjust the details to match your event.",
+      "popularBadge": "Most Requested",
+      "sampleScopeNote": "Customizable Scope • Sample Tier Framework",
+      "cardCta": "Request Custom Quote",
+      "items": {
+        "essential": {
+          "name": "Essential",
+          "audience": "Intimate & Mid-Range Ready",
+          "description": "Focused, dignified styling and day-of coordination ideal for home pujas, birthdays, Barse, engagements, and classic ceremonies.",
+          "features": {
+            "decor": "Clean floral & backdrop setup",
+            "coordination": "Single-day ritual timeline coordination",
+            "vendorSupport": "Vetted local vendor alignment",
+            "timeline": "Transparent itemized estimate"
+          }
+        },
+        "premium": {
+          "name": "Premium",
+          "audience": "Multi-Function Weddings & Galas",
+          "description": "Cohesive multi-event visual design across Haldi, Mehendi, Sangeet, and Wedding with dedicated guest hospitality.",
+          "features": {
+            "multiFunction": "2–3 day cohesive theme direction",
+            "bespokeMandap": "Bespoke mandap & stage architecture",
+            "hospitality": "RSVP & hotel welcome desk management",
+            "photoTeam": "Integrated photo, video & AV cueing"
+          }
+        },
+        "royal": {
+          "name": "Royal Luxury",
+          "audience": "Destination & Grand Scale",
+          "description": "Full-service destination production, concierge guest travel, multi-venue design, and executive show calling.",
+          "features": {
+            "destination": "Resort & heritage venue full buyout support",
+            "fullConcierge": "VIP guest travel, stay & hamper concierge",
+            "production": "Large-scale LED, truss & custom fabrication",
+            "dedicatedLead": "Senior planning director & full ground crew"
+          }
+        }
+      }
+    },
+    "process": {
+      "kicker": "How We Work",
+      "title": "A Simple Five-Step Process",
+      "subtitle": "You always know what happens next.",
+      "items": {
+        "discovery": {
+          "title": "Discovery & Budget",
+          "description": "Understand your rituals, muhurat dates, guest count, and preferred tier."
+        },
+        "concept": {
+          "title": "Concept & Venue",
+          "description": "Shortlist Maharashtra venues and align theme moodboards."
+        },
+        "vendors": {
+          "title": "Curation & Estimates",
+          "description": "Finalize itemized vendor scopes across decor, catering, and AV."
+        },
+        "logistics": {
+          "title": "Schedules & RSVPs",
+          "description": "Coordinate invitations, travel, stays, and ritual checklists."
+        },
+        "execution": {
+          "title": "On-Site Direction",
+          "description": "Supervise setup, timely ceremonies, and warm guest hospitality."
+        }
+      }
+    },
+    "faqs": {
+      "kicker": "Frequently Asked Questions",
+      "title": "Questions, Answered Clearly",
+      "subtitle": "Read simple answers to common event-planning questions.",
+      "items": {
+        "custom": {
+          "question": "Can we customize an Essential, Mid-Range, Premium, or Royal package?",
+          "answer": "Yes. Every tier serves as a flexible starting framework. You can add or remove elements such as catering coordination, photography, DJ, or guest transport based on your exact requirements."
+        },
+        "budget": {
+          "question": "How do you keep event pricing transparent without hidden costs?",
+          "answer": "After our initial consultation, we share an itemized scope breakdown covering decor, production, vendor fees, and logistics so you know what is included before confirming."
+        },
+        "maharashtra": {
+          "question": "Do you manage events outside Pune and Mumbai?",
+          "answer": "Yes. We serve Pune, Mumbai, Nashik, Nagpur, and resort or heritage destinations across Maharashtra, coordinating local logistics and travel smoothly."
+        },
+        "catering": {
+          "question": "Can you coordinate traditional Maharashtrian menus or pure-vegetarian catering?",
+          "answer": "Yes. We work alongside specialist caterers for traditional pangat seating, regional Maharashtrian feasts, Jain or pure-veg menus, and modern banquet spreads."
+        },
+        "partial": {
+          "question": "Can we book only decoration and stage setup without full planning?",
+          "answer": "Yes. You can engage our team strictly for mandap, floral, and stage decor, or opt for complete end-to-end event management."
+        },
+        "timeline": {
+          "question": "How early should we reach out before our event date?",
+          "answer": "For multi-day weddings during peak muhurat seasons, 3 to 6 months ahead is ideal. Intimate family functions and corporate meetings can often be planned on shorter notice depending on venue availability."
+        }
+      }
+    }
+  },
+  "themesPage": {
+    "hero": {
+      "kicker": "Event Themes Gallery",
+      "title": "Find a Look for Your Event",
+      "subtitle": "Explore wedding, family, festive, and corporate decor ideas that can fit your venue and budget.",
+      "pills": {
+        "curatedCount": "12 Curated Indian Themes",
+        "customPalettes": "Custom Florals & Fabric Palettes",
+        "tieredScope": "Essential, Premium & Royal Ready"
+      }
+    },
+    "gallery": {
+      "kicker": "Browse by Celebration Style",
+      "title": "Browse Event Themes",
+      "subtitle": "Filter the ideas by event type and compare the look, colours, and decor details.",
+      "filterAriaLabel": "Filter event themes by celebration category",
+      "filters": {
+        "all": "All Themes",
+        "traditionalWeddings": "Traditional Weddings",
+        "modernPreWedding": "Modern & Pre-Wedding",
+        "familyMilestones": "Family & Milestones",
+        "corporate": "Corporate"
+      },
+      "resultsAll": "Showing all {{shown}} of {{total}} sample themes",
+      "resultsFiltered": "Showing {{shown}} of {{total}} themes in {{category}}",
+      "resetFilter": "Show All Themes",
+      "paletteLegend": "Color swatches preview each theme's base palette",
+      "swatchTooltip": "Suggested decor color palette",
+      "highlightsHeading": "Design Highlights",
+      "cardCta": "Enquire About This Theme",
+      "emptyTitle": "No themes match this category",
+      "emptySubtitle": "Reset the filter to explore all twelve curated wedding, family, and corporate decor themes."
+    },
+    "items": {
+      "maharashtrian": {
+        "title": "Maharashtrian Traditional Wedding",
+        "description": "Authentic wada-inspired teakwood mandap anchored by fresh mango-leaf torans, mogra garlands, and traditional silk antarpat styling.",
+        "imageAlt": "Traditional Maharashtrian wedding mandap with carved dark wooden pillars, banana leaves, jasmine garlands, brass samai lamps, and warm ivory silk antarpat",
+        "highlights": {
+          "h1": "Carved wooden mandap with banana leaves & mango toran",
+          "h2": "Warm ivory & maroon-bordered silk antarpat drapery",
+          "h3": "Lit brass samai lamps, kalash & floral rangoli floor"
+        }
+      },
+      "rajasthani": {
+        "title": "Royal Rajasthani Wedding",
+        "description": "Regal heritage courtyard mandap combining carved sandstone arches, deep maroon velvet drapes, and flickering mashal warmth.",
+        "imageAlt": "Twilight Rajasthani sandstone palace courtyard wedding mandap draped in royal maroon velvet and peach silk with red rose garlands and glowing brass lanterns",
+        "highlights": {
+          "h1": "Royal maroon velvet canopy & warm peach pleated drapes",
+          "h2": "Cascading red rose & marigold mandap chandeliers",
+          "h3": "Brass pathway lanterns & heritage courtyard torches"
+        }
+      },
+      "southIndian": {
+        "title": "South Indian Traditional Wedding",
+        "description": "Serene temple-verandah mandapam abundant with fragrant mallige jasmine, pink lotus buds, and warm bronze oil lamps.",
+        "imageAlt": "Traditional South Indian wedding mandapam in a stone verandah with fresh plantain trees, white jasmine and lotus garlands, brass temple bells, and bronze kuthuvilakku lamps",
+        "highlights": {
+          "h1": "Fresh plantain columns & ivory-gold silk canopy",
+          "h2": "Cascading jasmine, pink lotus & bronze temple bells",
+          "h3": "Lit kuthuvilakku lamps & flower-filled brass urlis"
+        }
+      },
+      "modernFloral": {
+        "title": "Modern Floral Wedding",
+        "description": "Airy garden pavilion blending clean timber-and-brass geometry with abundant seasonal blooms and sunlit sheer linen.",
+        "imageAlt": "Sunlit garden wedding pavilion with sculptural dark wood and brass arch adorned with white orchids, ivory roses, peach dahlias, and sheer ivory drapes",
+        "highlights": {
+          "h1": "Architectural wood & matte brass asymmetrical arch",
+          "h2": "White orchids, peach garden roses & maroon accents",
+          "h3": "Sheer ivory ceiling drapery & woven natural aisle"
+        }
+      },
+      "haldi": {
+        "title": "Haldi Celebration",
+        "description": "Bright morning courtyard setup crafted around layered yellow-orange marigold walls, cane swing seating, and breathable cotton canopies.",
+        "imageAlt": "Sunlit Haldi courtyard featuring layered yellow and orange marigold floral wall, woven cane swing, and brass urlis filled with petals",
+        "highlights": {
+          "h1": "Full-height layered marigold & jasmine backdrop wall",
+          "h2": "Cane jhula seating with yellow handloom cushions",
+          "h3": "Brass urlis, earthen matkas & ivory cotton ceiling drapes"
+        }
+      },
+      "mehendi": {
+        "title": "Mehendi Ceremony",
+        "description": "Lively daytime lounge styled with emerald-and-peach fabric canopies, vibrant marigold strings, and comfortable cushioned gadda seating.",
+        "imageAlt": "Vibrant strands of fresh orange marigold flowers hung for an Indian Mehendi and festive courtyard celebration",
+        "highlights": {
+          "h1": "Emerald green & warm peach draped courtyard canopies",
+          "h2": "Low wooden diwan seating with embroidered bolsters",
+          "h3": "Marigold tassels, brass bells & colorful phulkari accents"
+        }
+      },
+      "sangeet": {
+        "title": "Sangeet Night",
+        "description": "High-energy evening courtyard anchored by overhead amber bistro lights, maroon floral stage arches, and a spacious dance floor.",
+        "imageAlt": "Evening Indian Sangeet courtyard with overhead warm fairy light canopy, maroon floral stage arch, polished wooden dance floor, and emerald velvet sofas",
+        "highlights": {
+          "h1": "Overhead warm fairy-light ceiling & hanging lanterns",
+          "h2": "Crimson-and-maroon floral stage framing & ivory drapes",
+          "h3": "Dedicated hardwood dance floor & emerald lounge seating"
+        }
+      },
+      "engagement": {
+        "title": "Engagement Ceremony",
+        "description": "Refined indoor Sakharpuda and ring-ceremony stage featuring sculpted ivory-peach roses, twin couple armchairs, and chandelier glow.",
+        "imageAlt": "Indian engagement and Sakharpuda stage inside a chandelier banquet hall with sweeping ivory and peach floral backdrop, twin velvet armchairs, and brass samai lamps",
+        "highlights": {
+          "h1": "Sweeping ivory-peach rose & hydrangea stage backdrop",
+          "h2": "Twin tufted couple armchairs on a clean ivory dais",
+          "h3": "Tall brass samai lamps & low floral stage border"
+        }
+      },
+      "dohaleJevan": {
+        "title": "Dohale Jevan / Baby Shower",
+        "description": "Gentle, auspicious family setting celebrating motherhood with fresh lotus-and-mogra torans, floral jhula styling, and brass lamps.",
+        "imageAlt": "Fresh pink lotus buds, crimson roses, and white tuberose garlands hung in a traditional Indian family ceremony doorway",
+        "highlights": {
+          "h1": "Mogra-and-lotus adorned swing or cushioned focal seat",
+          "h2": "Soft peach, green & marigold festive silk drapery",
+          "h3": "Warm family seating with brass oil lamps & floral urlis"
+        }
+      },
+      "namingCeremony": {
+        "title": "Naming Ceremony",
+        "description": "Intimate Barse and Namakaran decor welcoming the newborn with traditional rangoli artistry, earthen diyas, and a floral cradle corner.",
+        "imageAlt": "Traditional Indian floral rangoli illuminated by a lit earthen diya lamp welcoming guests to a family naming ceremony",
+        "highlights": {
+          "h1": "Flower-garlanded wooden paalna (cradle) focal stage",
+          "h2": "Handcrafted welcome rangoli & warm brass diya lighting",
+          "h3": "Soft ivory & terracotta fabric pleats for family portraits"
+        }
+      },
+      "luxuryBirthday": {
+        "title": "Luxury Birthday",
+        "description": "Poised evening celebration for milestone birthdays and jubilees with candlelit dining tables, floral centerpieces, and warm chandelier ambience.",
+        "imageAlt": "Spacious chandelier-lit indoor banquet hall dressed with crisp linen dining tables and floral centerpieces for a milestone birthday gala",
+        "highlights": {
+          "h1": "Curated floral focal backdrop & styled cake display table",
+          "h2": "Dressed banquet tables with fresh blooms & votive glow",
+          "h3": "Tasteful warm amber lighting & comfortable lounge corners"
+        }
+      },
+      "corporateGala": {
+        "title": "Corporate Gala",
+        "description": "Commanding formal awards and annual-dinner environment pairing royal dark green architectural stage panels with structured table hospitality.",
+        "imageAlt": "Upscale corporate gala hall featuring architectural warm ivory and royal dark green stage panels, presenter podium, white orchid round tables, and chandeliers",
+        "highlights": {
+          "h1": "Fluted royal green & ivory architectural stage panels",
+          "h2": "Dedicated presenter podium, warm spotlighting & AV framing",
+          "h3": "Crisp white-linen gala round tables with orchid centerpieces"
+        }
+      }
+    },
+    "craft": {
+      "kicker": "Tailored to Your Venue & Traditions",
+      "title": "How Every Theme Adapts to Your Celebration",
+      "subtitle": "Treat every concept above as a customizable starting blueprint that scales seamlessly across homes, banquet halls, lawns, and destination venues in Maharashtra.",
+      "items": {
+        "palettes": {
+          "title": "Bespoke Fabric & Color Palettes",
+          "description": "We refine silk drapes, bolster textiles, and floral hues to complement family attire, ritual customs, or corporate brand colors."
+        },
+        "florals": {
+          "title": "Fresh Seasonal Florals",
+          "description": "Hand-strung mogra, marigold, lotus, garden roses, and orchids sourced fresh for morning muhurats or evening receptions."
+        },
+        "lighting": {
+          "title": "Balanced Warm Lighting",
+          "description": "Brass samai lamps, courtyard fairy canopies, uplighting, and stage washes calibrated for both comfort and natural photography."
+        },
+        "budgetFlex": {
+          "title": "Essential, Premium & Royal Scaling",
+          "description": "Each visual concept scales gracefully across intimate family ceremonies, mid-range celebrations, and multi-day destination weddings."
+        }
+      }
+    }
+  },
+  "portfolioPage": {
+    "hero": {
+      "kicker": "Portfolio & Venue Transformations (Sample)",
+      "title": "See Event Ideas and Transformations",
+      "subtitle": "Browse sample setups and see how thoughtful planning can change a space.",
+      "sampleNotice": "Demonstration Showcase: All events, guest capacities, and city examples below are clearly labeled sample concepts until genuine company project photographs and verified client albums are supplied.",
+      "pills": {
+        "sampleCount": "8 Sample Event Showcases",
+        "maharashtraScale": "Intimate to 600+ Guest Scale (Sample)",
+        "beforeAfterReady": "Before & After Venue Comparison"
+      }
+    },
+    "gallery": {
+      "kicker": "Curated Project Gallery",
+      "title": "Explore the Sample Portfolio",
+      "subtitle": "Filter by event type and open a sample to see the setup and planning details.",
+      "filterAriaLabel": "Filter portfolio showcases by event category",
+      "filters": {
+        "all": "All Showcases",
+        "weddings": "Weddings",
+        "preWedding": "Pre-Wedding",
+        "receptions": "Receptions & Dining",
+        "corporateCultural": "Corporate & Cultural"
+      },
+      "resultsAll": "Showing all {{shown}} of {{total}} sample showcases",
+      "resultsFiltered": "Showing {{shown}} of {{total}} sample showcases in {{category}}",
+      "resetFilter": "Show All Showcases",
+      "lightboxHint": "Select any card to open full view & event details",
+      "inspectCta": "View Details & Gallery",
+      "emptyTitle": "No showcases match this category",
+      "emptySubtitle": "Reset the filter to inspect all eight sample event showcases."
+    },
+    "items": {
+      "stoneReception": {
+        "title": "Heritage Stone Courtyard Reception",
+        "venueSetting": "Open-Air Basalt Stone Courtyard",
+        "location": "Pune, Maharashtra (Sample)",
+        "guestScale": "~450 Guests (Sample)",
+        "budgetScope": "Premium / Royal Concept (Sample)",
+        "summary": "Evening heritage courtyard anchored by arched warm lighting, crimson-and-ivory floral wall framing, ivory tufted couple seating, and brass lanterns.",
+        "imageAlt": "Evening basalt stone courtyard wedding reception stage with ivory sofa, crimson-and-ivory floral wall, and glowing brass lanterns",
+        "highlights": {
+          "h1": "Layered red, rose, and ivory floral backdrop framing stone pillars",
+          "h2": "Warm arch perimeter illumination with clustered brass floor lanterns",
+          "h3": "Elevated wooden dais with ivory runner and brass samai accents"
+        }
+      },
+      "lotusMandap": {
+        "title": "Lotus & Rajnigandha Morning Mandap",
+        "venueSetting": "Morning Ritual Verandah",
+        "location": "Pune, Maharashtra (Sample)",
+        "guestScale": "~350 Guests (Sample)",
+        "budgetScope": "Essential / Premium Concept (Sample)",
+        "summary": "Hand-strung pink lotus buds, crimson roses, and fresh tuberose garlands tailored for a calm morning Maharashtrian muhurat.",
+        "imageAlt": "Fresh pink lotus buds, crimson roses, and white tuberose floral garlands hanging at an Indian wedding venue",
+        "highlights": {
+          "h1": "Fresh rajnigandha strands paired with pink lotus bud drops",
+          "h2": "Auspicious dawn fragrance suited for indoor or courtyard pheras",
+          "h3": "Coordinated kalash, toran, and mandap pillar floral finishing"
+        }
+      },
+      "palaceMandap": {
+        "title": "Heritage Sandstone Palace Mandap",
+        "venueSetting": "Twilight Heritage Courtyard",
+        "location": "Destination Style, Maharashtra (Sample)",
+        "guestScale": "~280 Guests (Sample)",
+        "budgetScope": "Royal Luxury Concept (Sample)",
+        "summary": "Multi-day destination wedding centerpiece pairing carved sandstone architecture with deep maroon velvet drapes, rose chandeliers, and warm torches.",
+        "imageAlt": "Twilight sandstone palace courtyard wedding mandap draped in royal maroon velvet and peach silk with rose garlands and glowing brass lanterns",
+        "highlights": {
+          "h1": "Carved mandap structure dressed in maroon velvet and peach silk",
+          "h2": "Aisle bordered by alternating floral brass urns and lanterns",
+          "h3": "Central havan kund seating integrated with warm courtyard lighting"
+        }
+      },
+      "marigoldHaldi": {
+        "title": "Sunlit Marigold Haldi Courtyard",
+        "venueSetting": "Daytime Heritage Verandah",
+        "location": "Nashik, Maharashtra (Sample)",
+        "guestScale": "~180 Guests (Sample)",
+        "budgetScope": "Essential / Premium Concept (Sample)",
+        "summary": "Vibrant morning Haldi lounge designed around cascading marigold garlands, woven cane jhula seating, and petal-filled brass urlis.",
+        "imageAlt": "Sunlit Indian Haldi courtyard setup with marigold floral wall, woven cane swing, and brass urlis filled with petals",
+        "highlights": {
+          "h1": "Dense dual-tone yellow and orange marigold floral backdrop wall",
+          "h2": "Cane jhula focal seat with sunlit cotton canopy overhead",
+          "h3": "Brass urlis, clay pots, and floral platter staging for family rituals"
+        }
+      },
+      "emeraldSangeet": {
+        "title": "Royal Emerald & Maroon Sangeet",
+        "venueSetting": "Evening Courtyard Dance Arena",
+        "location": "Pune, Maharashtra (Sample)",
+        "guestScale": "~320 Guests (Sample)",
+        "budgetScope": "Premium Concept (Sample)",
+        "summary": "Celebratory evening sangeet courtyard featuring overhead amber fairy-light canopies, maroon floral stage arch, hardwood dance floor, and plush sofas.",
+        "imageAlt": "Indian Sangeet evening courtyard with overhead fairy lights, maroon floral stage arch, wooden dance floor, and emerald velvet seating",
+        "highlights": {
+          "h1": "Overhead warm fairy-light ceiling and suspended courtyard lanterns",
+          "h2": "Dedicated polished wooden dance floor with clear stage sightlines",
+          "h3": "Emerald and champagne lounge clusters for relaxed family viewing"
+        }
+      },
+      "chandelierBanquet": {
+        "title": "Grand Chandelier Reception Dining",
+        "venueSetting": "Indoor Banquet Hall",
+        "location": "Mumbai, Maharashtra (Sample)",
+        "guestScale": "~600 Guests (Sample)",
+        "budgetScope": "Premium / Royal Concept (Sample)",
+        "summary": "Spacious indoor banquet dining layout with dressed round tables, coordinated floral centerpieces, and smooth buffet traffic separation.",
+        "imageAlt": "Spacious indoor Indian banquet hall illuminated by chandeliers with dressed round dining tables and floral centerpieces",
+        "highlights": {
+          "h1": "Generous round-table spacing engineered for smooth family service",
+          "h2": "Crisp gold-trimmed ivory linen and elevated floral centerpieces",
+          "h3": "Dedicated perimeter buffet staging preserving central dining calm"
+        }
+      },
+      "corporateAwards": {
+        "title": "Royal Green & Ivory Corporate Gala",
+        "venueSetting": "Ballroom Conference & Gala Hall",
+        "location": "Mumbai, Maharashtra (Sample)",
+        "guestScale": "~400 Delegates (Sample)",
+        "budgetScope": "Corporate Production (Sample)",
+        "summary": "Formal annual awards dinner pairing fluted royal green and warm ivory stage panels with white orchid round-table hospitality and crisp AV framing.",
+        "imageAlt": "Transformed corporate gala banquet hall featuring royal dark green and ivory architectural stage panels, podium, and white-linen round dining tables",
+        "highlights": {
+          "h1": "Custom architectural fluted stage panels in royal green and ivory",
+          "h2": "Spotlit presenter podium balanced for photography and stage projection",
+          "h3": "Formal 8-seater banquet rounds with orchid and votive centerpieces"
+        }
+      },
+      "deepotsavCultural": {
+        "title": "Deepotsav & Cultural Courtyard",
+        "venueSetting": "Evening Festive Entrance",
+        "location": "Nagpur, Maharashtra (Sample)",
+        "guestScale": "~250 Guests (Sample)",
+        "budgetScope": "Essential Concept (Sample)",
+        "summary": "Traditional cultural welcome combining handcrafted floral rangoli motifs and warm earthen diya illumination for evening family and festive programmes.",
+        "imageAlt": "Traditional colourful Indian floral rangoli illuminated by a lit earthen diya lamp",
+        "highlights": {
+          "h1": "Handcrafted radial floral rangoli welcoming guests at the threshold",
+          "h2": "Safe earthen diya and brass lamp perimeter placement",
+          "h3": "Adaptable for Diwali Milan, Ganeshotsav, and cultural gatherings"
+        }
+      }
+    },
+    "transformation": {
+      "kicker": "Before-and-After Venue Transformation",
+      "title": "From an Empty Space to a Finished Event",
+      "subtitle": "Move the slider to compare the space before and after setup.",
+      "sampleTag": "Sample Spatial Transformation",
+      "steps": {
+        "spatial": {
+          "title": "Spatial Layout & Sightlines",
+          "description": "Measure bare hall pillars, ceiling clearances, stage sightlines, and buffet flow before fabricating a single panel."
+        },
+        "fabrication": {
+          "title": "Architectural Stage & Florals",
+          "description": "Install freestanding fluted backdrops, acoustic wraps, and fresh floral clusters cleanly within venue guidelines."
+        },
+        "ambience": {
+          "title": "Warm Lighting & Table Dressing",
+          "description": "Balance ambient chandeliers, stage washes, crisp floor-length linens, and votive glow for comfort and clarity."
+        }
+      }
+    },
+    "lightbox": {
+      "closeLabel": "Close showcase details",
+      "previousLabel": "Previous showcase",
+      "nextLabel": "Next showcase",
+      "sampleNote": "Sample demonstration project used for illustrative layout and capacity reference until authentic company albums are added.",
+      "locationLabel": "Sample Region",
+      "guestLabel": "Illustrative Scale",
+      "venueLabel": "Setting",
+      "tierLabel": "Scope Alignment",
+      "scopeHeading": "Key Decor & Execution Elements",
+      "enquiryCta": "Plan a Similar Celebration"
+    }
+  },
+  "aboutPage": {
+    "hero": {
+      "kicker": "About the brand framework",
+      "title": "We Make Event Planning Easy",
+      "subtitle": "We help families and organizations plan beautiful Indian events with clear steps and careful execution.",
+      "cta": "Start a conversation",
+      "sampleNote": "Sample brand positioning",
+      "imageAlt": "Traditional Indian wedding mandap with warm floral styling and brass details",
+      "imageCaption": "Sample event visual — not a verified company archive"
+    },
+    "story": {
+      "kicker": "The brand story",
+      "title": "A Simple Way to Plan a Special Event",
+      "subtitle": "Our approach is clear: understand your needs, plan every detail, and support you on the day.",
+      "paragraphOne": "Utsav & Co. is framed as a thoughtful planning partner: a team that listens carefully, understands the meaning behind each ritual, and turns many moving parts into one composed celebration.",
+      "paragraphTwo": "From the first family conversation to the last guest departure, the experience is designed around clear scope, respectful coordination, and an eye for details that feel personal rather than formulaic.",
+      "verificationNote": "Official founders, launch date, operating history, and company milestones will be added only after the company supplies verified information.",
+      "imageAlt": "Indian Sangeet-inspired event styling with warm lights and floral stage details",
+      "imageTag": "Illustrative visual"
+    },
+    "direction": {
+      "kicker": "Mission & vision",
+      "title": "A Clear Plan for Your Event",
+      "subtitle": "We keep every event thoughtful, organized, and easy to manage.",
+      "mission": {
+        "title": "Our mission",
+        "description": "To make Indian event planning feel more considered, transparent, and welcoming by bringing cultural understanding, creative direction, and disciplined execution together."
+      },
+      "vision": {
+        "title": "Our vision",
+        "description": "To become a trusted celebration partner for families, institutions, and organizations who want memorable events without losing the meaning, warmth, and ease of the occasion."
+      }
+    },
+    "values": {
+      "kicker": "What guides the work",
+      "title": "What Matters to Us",
+      "subtitle": "Simple promises guide every decision.",
+      "items": {
+        "care": {
+          "title": "People first",
+          "description": "We plan around families, guests, elders, teams, and the small moments that make an event feel looked after."
+        },
+        "clarity": {
+          "title": "Clear communication",
+          "description": "Scope, budgets, timelines, vendors, and next steps should be easy to understand before decisions are made."
+        },
+        "craft": {
+          "title": "Thoughtful craft",
+          "description": "Every palette, floral note, stage detail, and guest touchpoint should support the character of the occasion."
+        },
+        "respect": {
+          "title": "Cultural respect",
+          "description": "Traditions are approached with curiosity and care, with room for each family or organization to make the celebration their own."
+        }
+      }
+    },
+    "verification": {
+      "kicker": "Verified information policy",
+      "title": "Clear Information Builds Trust",
+      "subtitle": "Company facts and statistics will be added only when they are verified.",
+      "cardTitle": "Statistics intentionally withheld",
+      "cardDescription": "There are no published client counts, years of experience, event totals, or success percentages in this stage. This keeps the About page accurate and ready for genuine proof points later.",
+      "status": "Awaiting verified company data"
+    },
+    "team": {
+      "kicker": "The people behind the planning",
+      "title": "A team section ready for real introductions",
+      "subtitle": "Replace each role card with an authorized name, portrait, biography, and contact responsibility when the team details are confirmed.",
+      "photoPlaceholder": "Authorized photo to be supplied",
+      "namePlaceholder": "Team member name to be supplied",
+      "items": {
+        "creativeLead": {
+          "role": "Creative direction",
+          "description": "Placeholder for the person shaping visual language, themes, florals, and stage storytelling."
+        },
+        "planningLead": {
+          "role": "Planning & production",
+          "description": "Placeholder for the person coordinating schedules, vendors, budgets, and on-ground execution."
+        },
+        "hospitalityLead": {
+          "role": "Guest experience",
+          "description": "Placeholder for the person caring for invitations, hospitality, movement, and family communication."
+        }
+      }
+    }
+  },
+  "testimonialsPage": {
+    "hero": {
+      "kicker": "Testimonials",
+      "title": "A review space built for real voices",
+      "subtitle": "Customer feedback belongs here when it has been received, approved, and connected to a verified event context.",
+      "verificationNote": "No customer identities, photographs, event dates, or review claims are presented as real in this stage. Every card below is a clearly marked replacement placeholder."
+    },
+    "cards": {
+      "kicker": "Review cards",
+      "title": "Ready for approved customer stories",
+      "subtitle": "The layout supports wedding, family, cultural, and corporate feedback while protecting customer identity until permission is confirmed."
+    },
+    "card": {
+      "sampleTag": "Review placeholder",
+      "clientPlaceholder": "Customer name to be supplied",
+      "eventLabel": "Event",
+      "datePlaceholder": "Event date to be verified",
+      "locationPlaceholder": "Event location to be verified",
+      "photoPlaceholder": "Customer photograph withheld until written authorization is supplied."
+    },
+    "items": {
+      "wedding": {
+        "category": "Wedding category to be verified",
+        "quote": "Approved customer review copy will appear here after the client provides consent for publication."
+      },
+      "family": {
+        "category": "Family celebration category to be verified",
+        "quote": "This space is reserved for an authentic family celebration review, retained in the customer’s own words."
+      },
+      "corporate": {
+        "category": "Corporate event category to be verified",
+        "quote": "This space is reserved for an authorized organizational testimonial with its event context confirmed."
+      }
+    },
+    "carousel": {
+      "kicker": "Review carousel",
+      "title": "Browse the stories as they are approved",
+      "subtitle": "A reusable carousel keeps longer reviews easy to read on desktop and touch-friendly on mobile.",
+      "previous": "Previous review",
+      "next": "Next review"
+    },
+    "video": {
+      "kicker": "Optional video testimonials",
+      "title": "A polished home for authorized recordings",
+      "subtitle": "Video cards can be activated when the company has consented recordings, captions, thumbnails, and shareable hosting links.",
+      "cta": "Video pending approval"
+    }
+  },
+  "contactPage": {
+    "hero": {
+      "kicker": "Contact Us",
+      "title": "Tell Us About Your Event",
+      "subtitle": "Share a few details. We will help you choose the right service and next step.",
+      "noteTitle": "A clear starting brief",
+      "noteDescription": "Your event category, date, location, guest count, budget tier, and requirements help frame a useful first conversation."
+    },
+    "form": {
+      "kicker": "Event enquiry",
+      "title": "Tell Us What You Need",
+      "requiredNote": "Required fields are marked by validation",
+      "submit": "Send enquiry",
+      "submitting": "Sending enquiry…",
+      "success": "Your enquiry was submitted successfully. The configured enquiry service accepted the request.",
+      "failure": "The enquiry service could not accept this request. Please try again or use the configured contact option.",
+      "notConfigured": "This form is not connected yet. Configure VITE_ENQUIRY_ENDPOINT before accepting enquiries.",
+      "fields": {
+        "name": { "label": "Name", "placeholder": "Your full name" },
+        "phone": { "label": "Indian phone number", "placeholder": "+91 followed by 10 digits" },
+        "email": { "label": "Email", "placeholder": "you@example.com" },
+        "eventCategory": {
+          "label": "Event category",
+          "placeholder": "Select an event category",
+          "options": {
+            "personalFamily": "Personal & family celebrations",
+            "weddingPreWedding": "Wedding & pre-wedding celebrations",
+            "corporateBusiness": "Corporate & business events",
+            "specialCultural": "Special & cultural celebrations"
+          }
+        },
+        "eventDate": { "label": "Event date", "placeholder": "Select your event date" },
+        "eventLocation": { "label": "Event location", "placeholder": "City, venue, or preferred area" },
+        "guestCount": { "label": "Estimated guest count", "placeholder": "Number of guests" },
+        "budget": {
+          "label": "Budget range",
+          "placeholder": "Select a planning tier",
+          "options": {
+            "essential": "Essential celebration",
+            "premium": "Premium celebration",
+            "royal": "Royal celebration"
+          }
+        },
+        "requirements": { "label": "Additional requirements", "placeholder": "Tell us about rituals, decor, hospitality, production, or anything important to your event." }
+      },
+      "errors": {
+        "nameRequired": "Please enter your name.",
+        "nameShort": "Please enter at least 2 characters.",
+        "phoneRequired": "Please enter an Indian phone number.",
+        "phoneInvalid": "Use +91 followed by a valid 10-digit Indian mobile number.",
+        "emailRequired": "Please enter your email address.",
+        "emailInvalid": "Please enter a valid email address.",
+        "categoryRequired": "Please select an event category.",
+        "dateRequired": "Please select an event date.",
+        "datePast": "Please select today or a future date.",
+        "locationRequired": "Please enter an event location.",
+        "guestsRequired": "Please enter the estimated guest count.",
+        "guestsInvalid": "Guest count must be a whole number greater than zero.",
+        "budgetRequired": "Please select a budget range.",
+        "requirementsLong": "Please keep additional requirements under 2,000 characters."
+      }
+    },
+    "details": {
+      "kicker": "Contact details",
+      "title": "A direct line when configured",
+      "subtitle": "Phone, email, WhatsApp, and address details appear here only after the project owner supplies them.",
+      "phoneLabel": "Phone",
+      "emailLabel": "Email",
+      "instagramLabel": "Instagram",
+      "addressLabel": "Address",
+      "notConfigured": "Not configured",
+      "whatsappCta": "Start a WhatsApp enquiry",
+      "whatsappNotConfigured": "WhatsApp will appear here after VITE_WHATSAPP_NUMBER is configured."
+    },
+    "map": {
+      "title": "Location & map",
+      "subtitle": "Only a supplied company address and map embed URL are displayed.",
+      "iframeTitle": "Company location map",
+      "addressOnly": "Address supplied — map embed pending",
+      "notConfigured": "Location not configured",
+      "configurationNote": "Set VITE_COMPANY_ADDRESS and VITE_MAP_EMBED_URL to show the actual company location."
+    }
+  },
+  "seo": {
+    "home": { "title": "Indian Event Management Across Maharashtra | Utsav & Co. Events", "description": "Plan Indian weddings, family celebrations, traditional ceremonies, corporate events, and cultural programmes across Maharashtra." },
+    "about": { "title": "About Us | Utsav & Co. Events", "description": "Learn about the event-management approach, mission, vision, values, and team framework for Utsav & Co. Events." },
+    "services": { "title": "Services & Packages | Utsav & Co. Events", "description": "Explore Indian wedding planning, family functions, corporate events, cultural programmes, production, hospitality, and flexible planning tiers." },
+    "themes": { "title": "Event Themes | Utsav & Co. Events", "description": "Browse Maharashtrian, traditional, Haldi, Mehendi, Sangeet, modern, birthday, and corporate event theme concepts." },
+    "portfolio": { "title": "Portfolio | Utsav & Co. Events", "description": "Explore sample Indian event concepts, venue transformations, decor details, and celebration planning references." },
+    "testimonials": { "title": "Testimonials | Utsav & Co. Events", "description": "View the testimonial layout prepared for approved customer feedback, event context, and authorized media." },
+    "contact": { "title": "Contact Us | Utsav & Co. Events", "description": "Share your event requirements for a considered planning conversation across Maharashtra." },
+    "notFound": { "title": "Page Not Found | Utsav & Co. Events", "description": "The requested page could not be found. Return to the event-management website homepage." }
+  },
+  "pages": {
+    "home": {
+      "kicker": "Home",
+      "title": "Curated Indian Celebrations Across Maharashtra",
+      "subtitle": "Welcome."
+    },
+    "about": {
+      "kicker": "Stage 2 Preview — About Us",
+      "title": "Rooted in Tradition, Driven by Precision",
+      "subtitle": "Company story, mission, vision, values, statistics, and team presentation will be built in Stage 7."
+    },
+    "services": {
+      "kicker": "Stage 2 Preview — Services & Packages",
+      "title": "Complete Indian Event Solutions",
+      "subtitle": "All eight Indian event categories, customizable packages, planning workflow, and FAQs will be built in Stage 4."
+    },
+    "themes": {
+      "kicker": "Stage 2 Preview — Event Themes",
+      "title": "Signature Mandap, Floral & Festive Themes",
+      "subtitle": "Interactive theme gallery and category filtering for Maharashtrian, modern, Haldi, Sangeet, and corporate themes will be built in Stage 5."
+    },
+    "portfolio": {
+      "kicker": "Stage 2 Preview — Portfolio",
+      "title": "Celebrations & Venue Transformations",
+      "subtitle": "Project gallery, category filtering, event details, and before-and-after comparison will be built in Stage 6."
+    },
+    "testimonials": {
+      "kicker": "Stage 2 Preview — Testimonials",
+      "title": "Trusted by Families & Organizations",
+      "subtitle": "Client reviews, event stories, and testimonial carousel will be built in Stage 7."
+    },
+    "contact": {
+      "kicker": "Stage 2 Preview — Contact Us",
+      "title": "Begin Planning Your Celebration",
+      "subtitle": "Validated +91 enquiry form, budget tiers, WhatsApp integration, and Maharashtra contact details will be built in Stage 8."
+    },
+    "notFound": {
+      "kicker": "Page Not Found",
+      "title": "This Page Is Not Part of Our Celebrations",
+      "subtitle": "The route you requested does not exist. Use the navigation above or return to the homepage."
+    }
+  }
+}
