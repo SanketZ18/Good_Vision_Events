@@ -33,6 +33,20 @@ export function Footer() {
             <p className="max-w-sm text-sm leading-relaxed text-warm-ivory/80">
               {t("footer.tagline")}
             </p>
+            <div className="space-y-1 pt-2 text-xs text-warm-ivory/70">
+              <p>
+                {t("footer.servingAcross", { region: BRAND_CONFIG.primaryRegion })}{" "}
+                <span className="font-medium text-warm-peach">
+                  {BRAND_CONFIG.serviceCities.join(" â€¢ ")}
+                </span>
+              </p>
+              <p>
+                {t("footer.rights", {
+                  year: new Date().getFullYear(),
+                  company: BRAND_CONFIG.companyName,
+                })}
+              </p>
+            </div>
           </div>
 
           <div className="lg:col-span-2">
@@ -138,7 +152,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 border-t border-warm-ivory/20 pt-5 text-xs text-warm-ivory/70">
+        <div className="hidden">
           <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
             <p>
               {t("footer.servingAcross", { region: BRAND_CONFIG.primaryRegion })}{" "}
