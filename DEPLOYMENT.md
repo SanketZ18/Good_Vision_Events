@@ -10,11 +10,11 @@
 
 ## Environment variables
 
-All contact and submission values are intentionally empty by default. Configure only verified production values in Vercel Project Settings:
+All contact and submission values are intentionally empty by default. The browser-facing enquiry endpoint is defined in the tracked `vercel.json` so Git-triggered Vercel builds receive it without committing `.env`. Configure the remaining verified production values in Vercel Project Settings:
 
 | Variable | Required for | Notes |
 | --- | --- | --- |
-| `VITE_ENQUIRY_ENDPOINT` | Form submission | Google Apps Script `/exec` URL that accepts the enquiry form payload. The form will not claim success without it. |
+| `VITE_ENQUIRY_ENDPOINT` | Form submission | Google Apps Script `/exec` URL defined in `vercel.json`; override it in Vercel Project Settings only when changing the endpoint. |
 | `VITE_WHATSAPP_NUMBER` | WhatsApp CTA | Verified Indian WhatsApp number with country code (`91` plus 10 digits); malformed values are ignored. |
 | `VITE_COMPANY_PHONE` | Phone display | Official phone number only. |
 | `VITE_COMPANY_EMAIL` | Email display | Official enquiry email only. |
@@ -23,9 +23,9 @@ All contact and submission values are intentionally empty by default. Configure 
 | `VITE_MAP_EMBED_URL` | Embedded map | Optional override; defaults to a Google Maps embed for the supplied Good Vision location. |
 | `VITE_COMPANY_NAME` | Brand name override | Optional; Good Vision Events Management is used when omitted. |
 
-After adding or changing `VITE_` variables, trigger a new Vercel deployment because Vite embeds them at build time.
+After adding or changing `VITE_` variables, trigger a new Vercel deployment because Vite embeds them at build time. The currently deployed site must be redeployed after this configuration change.
 
-The current workspace `.env` contains the supplied Good Vision email and Instagram profile, plus temporary phone/WhatsApp values that should be replaced before production deployment. Deploy `google-apps-script/Code.gs` as a Google Apps Script Web app for the supplied spreadsheet, set its `/exec` URL as `VITE_ENQUIRY_ENDPOINT`, and rebuild before enabling live enquiries. See [google-apps-script/README.md](google-apps-script/README.md) for the one-time setup.
+The current workspace `.env` contains local development values. Deploy `google-apps-script/Code.gs` as a Google Apps Script Web app for the supplied spreadsheet, keep its `/exec` URL synchronized with the `VITE_ENQUIRY_ENDPOINT` value in `vercel.json`, and rebuild before enabling live enquiries. See [google-apps-script/README.md](google-apps-script/README.md) for the one-time setup.
 
 Never commit `.env`, credential JSON files, private keys, certificates, or `.clasp.json`. The repository `.gitignore` is configured to exclude these files; commit only `.env.example` with blank values.
 

@@ -1,5 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "env": {
+    "VITE_ENQUIRY_ENDPOINT": "https://script.google.com/macros/s/AKfycbzTnxIJkgq9sQQEoSSSWEKUQyD7sf-rX_HYYmmwT-X6RuFY_5fYSU1JOU3LYFcNGmKY/exec"
+  },
   "rewrites": [
     {
       "source": "/(.*)",
