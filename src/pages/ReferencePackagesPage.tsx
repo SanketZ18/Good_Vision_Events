@@ -148,7 +148,7 @@ export function ReferencePackagesPage() {
       <div className="editorial-container">
         <div className="max-w-2xl">
           <p className="editorial-kicker !text-warm-peach">Optional additions</p>
-          <h2 className="mt-4 font-heading text-4xl font-semibold md:text-6xl">Make the moment your own.</h2>
+          <h2 className="mt-4 font-heading text-4xl font-semibold text-warm-ivory md:text-6xl">Make the moment your own.</h2>
           <p className="mt-5 leading-relaxed text-warm-ivory/70">Add-on services are quoted separately, so you only pay for what your event actually needs.</p>
         </div>
         <div className="relative mt-12 grid gap-px overflow-hidden rounded-2xl border border-warm-ivory/15 bg-warm-ivory/15 sm:grid-cols-2 lg:grid-cols-3">

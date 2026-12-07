@@ -33,7 +33,7 @@
     "whatsappUnconfigured": "Direct enquiry available on Contact page",
     "contactNotConfigured": "Contact detail not configured",
     "instagramLabel": "Instagram · @goodvision.events",
-    "rights": "Thoughtful planning for meaningful occasions.",
+    "rights": "© {{year}} {{company}}. All rights reserved.",
     "specialtyLinks": {
       "weddings": "Wedding & Sakharpuda Planning",
       "ceremonies": "Traditional & Family Functions",

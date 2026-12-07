@@ -138,15 +138,20 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="hidden" aria-hidden="true">
-          <div className="space-y-1 text-xs text-warm-ivory/70">
+        <div className="mt-10 border-t border-warm-ivory/20 pt-5 text-xs text-warm-ivory/70">
+          <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
             <p>
               {t("footer.servingAcross", { region: BRAND_CONFIG.primaryRegion })}{" "}
               <span className="font-medium text-warm-peach">
                 {BRAND_CONFIG.serviceCities.join(" • ")}
               </span>
             </p>
-            <p>{t("footer.rights", { company: BRAND_CONFIG.companyName })}</p>
+            <p>
+              {t("footer.rights", {
+                year: new Date().getFullYear(),
+                company: BRAND_CONFIG.companyName,
+              })}
+            </p>
           </div>
 
         </div>
