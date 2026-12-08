@@ -39,7 +39,7 @@ export function Navbar() {
         ].join(" ")}
       >
         <div className="editorial-container flex h-[4.75rem] items-center justify-between gap-4">
-          <BrandMark tone="light" />
+          <BrandMark tone="light" variant="navbar" />
 
           <nav
             aria-label={t("common.primaryNavLabel")}

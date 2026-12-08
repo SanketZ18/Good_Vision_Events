@@ -8,6 +8,12 @@
   <meta name="description"
     content="Good Vision Events Management plans weddings, family celebrations, corporate events, and cultural programmes across Maharashtra." />
   <title>Good Vision Events Management.</title>
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="preload" as="image" href="/brand-logo.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -16,9 +22,161 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@400;500;600;700&display=swap"
     rel="stylesheet" />
+  <style>
+    #app-preloader {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 1.5rem;
+      padding: 1.5rem;
+      background:
+        radial-gradient(circle at 50% 44%, rgba(240, 223, 184, 0.42), transparent 58%),
+        #fcfaf2;
+      transition:
+        opacity 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+        visibility 0s linear 0.4s;
+    }
+
+    #app-preloader.is-hidden {
+      opacity: 0;
+      visibility: hidden;
+      transform: scale(1.015);
+      pointer-events: none;
+    }
+
+    .gv-preloader-stage {
+      position: relative;
+      display: grid;
+      place-items: center;
+      width: min(14.5rem, 62vw);
+      height: min(14.5rem, 62vw);
+    }
+
+    .gv-preloader-ring {
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      border: 2px solid rgba(74, 16, 37, 0.1);
+      border-top-color: #d7a43b;
+      border-right-color: rgba(215, 164, 59, 0.45);
+      animation: gv-preloader-spin 1.35s cubic-bezier(0.55, 0.15, 0.45, 0.85) infinite;
+    }
+
+    .gv-preloader-medallion {
+      position: relative;
+      display: grid;
+      place-items: center;
+      width: calc(100% - 1.125rem);
+      height: calc(100% - 1.125rem);
+      border-radius: 9999px;
+      padding: 1.25rem;
+      background-color: #ffffff;
+      box-shadow:
+        0 22px 54px -18px rgba(43, 7, 22, 0.24),
+        0 0 0 1px rgba(215, 164, 59, 0.28);
+      animation: gv-preloader-breathe 2.4s ease-in-out infinite;
+    }
+
+    .gv-preloader-logo {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 100%;
+      object-fit: contain;
+    }
+
+    .gv-preloader-track {
+      position: relative;
+      width: 7.5rem;
+      height: 2px;
+      border-radius: 9999px;
+      overflow: hidden;
+      background-color: rgba(74, 16, 37, 0.12);
+    }
+
+    .gv-preloader-track::after {
+      content: "";
+      position: absolute;
+      inset-block: 0;
+      left: -45%;
+      width: 55%;
+      border-radius: 9999px;
+      background: linear-gradient(90deg, transparent, #d7a43b, #4a1025, transparent);
+      animation: gv-preloader-shimmer 1.3s ease-in-out infinite;
+    }
+
+    .gv-preloader-caption {
+      margin: 0;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 0.6875rem;
+      font-weight: 600;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: #4a1025;
+      opacity: 0.78;
+    }
+
+    @keyframes gv-preloader-spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes gv-preloader-breathe {
+      0%,
+      100% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.022);
+      }
+    }
+
+    @keyframes gv-preloader-shimmer {
+      0% {
+        left: -50%;
+      }
+      100% {
+        left: 110%;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      #app-preloader {
+        transition: opacity 0.01ms linear, visibility 0s linear 0.01ms;
+      }
+      .gv-preloader-ring,
+      .gv-preloader-medallion,
+      .gv-preloader-track::after {
+        animation: none !important;
+      }
+    }
+  </style>
 </head>
 
 <body>
+  <div id="app-preloader" role="status" aria-live="polite" aria-label="Loading Good Vision Events Management">
+    <div class="gv-preloader-stage">
+      <div class="gv-preloader-ring" aria-hidden="true"></div>
+      <div class="gv-preloader-medallion">
+        <img
+          src="/brand-logo.jpg"
+          alt="Good Vision Events Management"
+          width="640"
+          height="340"
+          class="gv-preloader-logo"
+          fetchpriority="high"
+        />
+      </div>
+    </div>
+    <div class="gv-preloader-track" aria-hidden="true"></div>
+    <p class="gv-preloader-caption">Good Vision Events</p>
+  </div>
   <div id="root"></div>
   <script type="module" src="/src/main.tsx"></script>
 </body>

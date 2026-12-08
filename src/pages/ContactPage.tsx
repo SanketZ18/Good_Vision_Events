@@ -67,6 +67,8 @@ function getInitialForm(searchParams: URLSearchParams): ContactFormState {
   };
 }
 
+const INDIAN_MOBILE_PATTERN = /^(?:\+91[\s-]?)?[6-9](?:[\s-]?\d){9}$/;
+
 function validateContactForm(form: ContactFormState, messages: Record<string, string>) {
   const errors: FormErrors = {};
   const trimmedName = form.name.trim();
@@ -79,7 +81,7 @@ function validateContactForm(form: ContactFormState, messages: Record<string, st
   else if (trimmedName.length < 2) errors.name = messages.nameShort;
 
   if (!trimmedPhone) errors.phone = messages.phoneRequired;
-  else if (!/^\+91[\s-]?[6-9]\d{9}$/.test(trimmedPhone)) {
+  else if (!INDIAN_MOBILE_PATTERN.test(trimmedPhone)) {
     errors.phone = messages.phoneInvalid;
   }
 

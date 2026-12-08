@@ -1009,7 +1009,7 @@
       "notConfigured": "This form is not connected yet. Deploy the Google Apps Script and set VITE_ENQUIRY_ENDPOINT to its /exec URL before accepting enquiries.",
       "fields": {
         "name": { "label": "Name", "placeholder": "Your full name" },
-        "phone": { "label": "Indian phone number", "placeholder": "+91 followed by 10 digits" },
+        "phone": { "label": "Mobile number", "placeholder": "10-digit mobile number or +91 9876543210" },
         "email": { "label": "Email", "placeholder": "you@example.com" },
         "eventCategory": {
           "label": "Event category",
@@ -1038,8 +1038,8 @@
       "errors": {
         "nameRequired": "Please enter your name.",
         "nameShort": "Please enter at least 2 characters.",
-        "phoneRequired": "Please enter an Indian phone number.",
-        "phoneInvalid": "Use +91 followed by a valid 10-digit Indian mobile number.",
+        "phoneRequired": "Please enter your mobile number.",
+        "phoneInvalid": "Enter a valid 10-digit Indian mobile number (+91 is optional).",
         "emailRequired": "Please enter your email address.",
         "emailInvalid": "Please enter a valid email address.",
         "categoryRequired": "Please select an event category.",
@@ -1117,7 +1117,7 @@
     "contact": {
       "kicker": "Stage 2 Preview — Contact Us",
       "title": "Begin Planning Your Celebration",
-      "subtitle": "Validated +91 enquiry form, budget tiers, WhatsApp integration, and Maharashtra contact details will be built in Stage 8."
+      "subtitle": "Validated enquiry form, budget tiers, WhatsApp integration, and Maharashtra contact details will be built in Stage 8."
     },
     "notFound": {
       "kicker": "Page Not Found",

@@ -13,7 +13,7 @@ import birthdayPortfolioImage from "@/assets/images/portfolio-banquet.jpg";
 import productLaunchPortfolioImage from "@/assets/images/portfolio-reception.jpg";
 import engagementPortfolioImage from "@/assets/images/theme-engagement.jpg";
 import awardsPortfolioImage from "@/assets/images/portfolio-corporate.jpg";
-import retreatPortfolioImage from "@/assets/images/vaibhav-nagare-0ci9am-l-Dk-unsplash.jpg";
+import retreatPortfolioImage from "@/assets/images/bg3.jpg";
 import babyShowerPortfolioImage from "@/assets/images/theme-haldi.jpg";
 import brandActivationPortfolioImage from "@/assets/images/anubhav-event-productions-vA7c_aEqKnk-unsplash.jpg";
 import anniversaryPortfolioImage from "@/assets/images/ben-rosett-nYugmV-SY6s-unsplash.jpg";

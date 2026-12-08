@@ -1,7 +1,7 @@
-import { lazy, Suspense } from "react";
+import { lazy, Suspense, useEffect } from "react";
 import { Route, Routes } from "react-router-dom";
-import { useTranslation } from "react-i18next";
 import { ROUTES } from "@/lib/routes";
+import { BrandLoader } from "@/components/common/BrandLoader";
 import { PageLayout } from "@/components/layout/PageLayout";
 import { ScrollToTop } from "@/components/layout/ScrollToTop";
 import { StagePlaceholderPage } from "@/pages/StagePlaceholderPage";
@@ -34,16 +34,33 @@ const ContactPage = lazy(() =>
   import("@/pages/ContactPage").then((module) => ({ default: module.ContactPage })),
 );
 
-function RouteLoading() {
-  const { t } = useTranslation();
+export function dismissAppPreloader(immediate = false) {
+  const preloader = document.getElementById("app-preloader");
+  if (!preloader || preloader.dataset.dismissed === "true") return;
+  preloader.dataset.dismissed = "true";
 
-  return (
-    <div className="editorial-container flex min-h-[40vh] items-center justify-center py-16">
-      <p role="status" className="rounded-full border border-warm-peach bg-pure-white px-5 py-3 text-sm text-royal-maroon shadow-[var(--shadow-soft)]">
-        {t("common.loading")}
-      </p>
-    </div>
-  );
+  const hideNow = () => {
+    preloader.classList.add("is-hidden");
+    preloader.setAttribute("aria-hidden", "true");
+    window.setTimeout(() => preloader.remove(), 460);
+  };
+
+  if (immediate || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    hideNow();
+    return;
+  }
+
+  const minDisplayMs = 450;
+  const remaining = Math.max(0, minDisplayMs - performance.now());
+  window.setTimeout(hideNow, remaining);
+}
+
+function PreloaderReadySignal() {
+  useEffect(() => {
+    dismissAppPreloader();
+  }, []);
+
+  return null;
 }
 
 export function App() {
@@ -51,7 +68,8 @@ export function App() {
     <>
       <ScrollToTop />
       <PageLayout>
-        <Suspense fallback={<RouteLoading />}>
+        <Suspense fallback={<BrandLoader />}>
+          <PreloaderReadySignal />
           <Routes>
             <Route path={ROUTES.home} element={<HomePage />} />
             <Route path={ROUTES.about} element={<AboutPage />} />

@@ -29,7 +29,7 @@ export function Footer() {
       <div className="editorial-container relative z-10 py-12 md:py-16">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12">
           <div className="space-y-4 lg:col-span-4">
-            <BrandMark tone="light" />
+            <BrandMark tone="light" variant="footer" />
             <p className="max-w-sm text-sm leading-relaxed text-warm-ivory/80">
               {t("footer.tagline")}
             </p>

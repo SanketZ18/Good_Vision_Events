@@ -67,7 +67,7 @@ export function MobileMenuDrawer({ isOpen, onClose }: MobileMenuDrawerProps) {
             className="fixed inset-y-0 right-0 flex w-full max-w-sm flex-col border-l border-deep-charcoal/12 bg-warm-ivory p-6 shadow-2xl sm:p-8"
           >
             <div className="flex items-center justify-between border-b border-deep-charcoal/10 bg-warm-ivory pb-5">
-              <BrandMark onNavigate={onClose} />
+              <BrandMark onNavigate={onClose} variant="drawer" />
 
               <button
                 ref={closeButtonRef}
