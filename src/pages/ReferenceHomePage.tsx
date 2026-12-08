@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { ArrowDown, ArrowLeft, ArrowRight, CalendarCheck2, Camera, CheckCircle2, Gift, HeartHandshake, Palette, ShieldCheck, Sparkles, Utensils } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
@@ -43,6 +43,43 @@ const HOME_RECENT_WORK = [
 ] as const;
 
 const HERO_AUTOPLAY_INTERVAL = 6000;
+const heroImagePreloadCache = new Map<string, Promise<void>>();
+
+function preloadHeroImage(src: string): Promise<void> {
+  const existing = heroImagePreloadCache.get(src);
+  if (existing) return existing;
+
+  const promise = new Promise<void>((resolve) => {
+    const img = new Image();
+    img.decoding = "async";
+    let settled = false;
+
+    const done = () => {
+      if (settled) return;
+      settled = true;
+      resolve();
+    };
+
+    const decodeAndResolve = () => {
+      if (typeof img.decode === "function") {
+        img.decode().then(done, done);
+      } else {
+        done();
+      }
+    };
+
+    img.onload = decodeAndResolve;
+    img.onerror = done;
+    img.src = src;
+
+    if (img.complete) {
+      decodeAndResolve();
+    }
+  });
+
+  heroImagePreloadCache.set(src, promise);
+  return promise;
+}
 
 function ShowcaseServiceCard({ title, description, Icon, image }: { title: string; description: string; Icon: LucideIcon; image: string }) {
   return <ActionLink to={`${ROUTES.contact}?service=${encodeURIComponent(title)}`} variant="ghost" className="group flex h-32 w-full items-center gap-3 !rounded-2xl !border !border-royal-maroon/10 !bg-warm-ivory !p-3 !text-left text-royal-maroon shadow-[0_12px_28px_rgba(20,0,8,.15)] transition duration-500 hover:-translate-y-2 hover:!border-terracotta hover:!bg-pure-white hover:shadow-[0_20px_38px_rgba(20,0,8,.3)] focus-visible:-translate-y-2 focus-visible:shadow-[0_20px_38px_rgba(20,0,8,.3)]"><span className="relative grid h-12 w-12 shrink-0 place-items-center overflow-hidden rounded-full bg-royal-maroon text-warm-peach"><img src={image} alt="" aria-hidden="true" className="absolute inset-0 h-full w-full object-cover opacity-30" /><Icon className="relative z-10 h-5 w-5" aria-hidden="true" /></span><span className="min-w-0"><span className="block font-heading text-base font-semibold leading-tight sm:text-lg">{title}</span><span className="mt-1 block text-[11px] leading-snug text-deep-charcoal/65">{description}</span></span><ArrowRight className="ml-auto h-4 w-4 shrink-0 text-terracotta transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true" /></ActionLink>;
@@ -82,31 +119,73 @@ export function ReferenceHomePage() {
   const [testimonialIndex, setTestimonialIndex] = useState(0);
   const [heroSlide, setHeroSlide] = useState(0);
   const heroSlides = LOCAL_MEDIA.heroBackgroundSlides;
+  const targetSlideRef = useRef(0);
+  const isMountedRef = useRef(true);
+
+  useEffect(() => {
+    isMountedRef.current = true;
+    return () => {
+      isMountedRef.current = false;
+    };
+  }, []);
+
+  // Warm up upcoming hero slides sequentially so bg1..bg9 are decoded before they enter.
+  useEffect(() => {
+    let cancelled = false;
+
+    async function warmSlides() {
+      for (let offset = 1; offset < heroSlides.length; offset++) {
+        if (cancelled) return;
+        const idx = (heroSlide + offset) % heroSlides.length;
+        await preloadHeroImage(heroSlides[idx]);
+      }
+    }
+
+    void warmSlides();
+    return () => {
+      cancelled = true;
+    };
+  }, [heroSlide, heroSlides]);
+
+  const selectHeroSlide = useCallback(
+    (nextIndex: number) => {
+      targetSlideRef.current = nextIndex;
+      const nextSrc = heroSlides[nextIndex];
+      void preloadHeroImage(nextSrc).then(() => {
+        if (isMountedRef.current && targetSlideRef.current === nextIndex) {
+          setHeroSlide(nextIndex);
+        }
+      });
+    },
+    [heroSlides],
+  );
 
   useEffect(() => {
     if (heroSlides.length < 2) return;
 
-    const intervalId = window.setInterval(() => {
-      setHeroSlide((currentSlide) => (currentSlide + 1) % heroSlides.length);
+    const timerId = window.setTimeout(() => {
+      selectHeroSlide((heroSlide + 1) % heroSlides.length);
     }, HERO_AUTOPLAY_INTERVAL);
 
-    return () => window.clearInterval(intervalId);
-  }, [heroSlide, heroSlides.length]);
+    return () => window.clearTimeout(timerId);
+  }, [heroSlide, heroSlides.length, selectHeroSlide]);
 
   const testimonial = REF_TESTIMONIALS[testimonialIndex];
 
   return (
     <>
       <section data-motion-static className="relative flex min-h-svh items-center overflow-hidden bg-deep-charcoal">
-        <div className="absolute inset-0 overflow-hidden bg-deep-charcoal" aria-live="off">
+        <div className="absolute inset-0 z-0 overflow-hidden bg-deep-charcoal" aria-live="off">
           <AnimatePresence initial={false} mode="sync">
             <motion.img
               key={heroSlides[heroSlide]}
               src={heroSlides[heroSlide]}
               alt=""
-              initial={{ opacity: 0, scale: 1.08 }}
-              animate={{ opacity: 1, scale: 1.14 }}
-              exit={{ opacity: 0, scale: 1.03 }}
+              decoding="async"
+              fetchPriority={heroSlide === 0 ? "high" : "auto"}
+              initial={{ opacity: 0, scale: 1.08, zIndex: 2 }}
+              animate={{ opacity: 1, scale: 1.14, zIndex: 2 }}
+              exit={{ opacity: 1, scale: 1.14, zIndex: 1, transition: { duration: 0.85 } }}
               transition={{
                 opacity: { duration: 0.8, ease: "easeOut" },
                 scale: { duration: HERO_AUTOPLAY_INTERVAL / 1000, ease: "linear" },
@@ -115,16 +194,16 @@ export function ReferenceHomePage() {
             />
           </AnimatePresence>
         </div>
-        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(0,0,0,.22),rgba(0,0,0,.16)_40%,rgba(0,0,0,.72))]" />
-        <motion.div initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }} className="editorial-container relative pb-20 pt-32 text-center">
+        <div className="pointer-events-none absolute inset-0 z-[1] bg-[linear-gradient(180deg,rgba(0,0,0,.22),rgba(0,0,0,.16)_40%,rgba(0,0,0,.72))]" />
+        <motion.div initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }} className="editorial-container relative z-[2] pb-20 pt-32 text-center">
           <span className="editorial-kicker !text-warm-peach">Event Management  -  Pune</span>
           <h1 className="mx-auto mt-6 max-w-6xl font-heading text-5xl font-semibold leading-[1.05] text-warm-ivory sm:text-6xl lg:text-7xl">We Turn Your Special Moments Into<br className="hidden lg:block" /> <em className="text-terracotta">Extraordinary Memories.</em></h1>
           <p className="mx-auto mt-6 max-w-2xl text-center text-lg text-warm-ivory/80 lg:max-w-5xl">From dream weddings and beautiful birthdays to grand celebrations<br className="hidden lg:block" /> and corporate events, we bring your vision to life with creativity, care, and perfection.</p>
           <div className="mt-10 flex flex-wrap justify-center gap-4"><ActionLink to={ROUTES.contact} variant="primary" size="lg" className="!bg-terracotta !text-deep-charcoal !border-terracotta hover:!bg-warm-peach" rightIcon={<ArrowRight className="h-4 w-4" aria-hidden="true" />}>Plan Your Event</ActionLink><a href="#work" className="inline-flex items-center justify-center rounded-full border border-warm-ivory/55 px-7 py-3.5 text-base font-medium text-warm-ivory transition hover:bg-warm-ivory hover:text-royal-maroon">View Our Work</a></div>
           <p className="mt-14 border-t border-warm-ivory/20 pt-8 text-sm uppercase tracking-[0.2em] text-warm-ivory/70">Planning, design and coordination under one roof</p>
-          <div className="mt-8 flex justify-center gap-2" role="group" aria-label="Choose hero image"><span className="sr-only">Hero image {heroSlide + 1} of {heroSlides.length}</span>{heroSlides.map((slide, index) => <button key={slide} type="button" aria-label={`Show hero image ${index + 1}`} aria-pressed={heroSlide === index} onClick={() => setHeroSlide(index)} className={`h-1.5 rounded-full transition-all ${heroSlide === index ? "w-8 bg-terracotta" : "w-1.5 bg-warm-ivory/50 hover:bg-warm-ivory"}`} />)}</div>
+          <div className="mt-8 flex justify-center gap-2" role="group" aria-label="Choose hero image"><span className="sr-only">Hero image {heroSlide + 1} of {heroSlides.length}</span>{heroSlides.map((slide, index) => <button key={slide} type="button" aria-label={`Show hero image ${index + 1}`} aria-pressed={heroSlide === index} onClick={() => selectHeroSlide(index)} className={`h-1.5 rounded-full transition-all ${heroSlide === index ? "w-8 bg-terracotta" : "w-1.5 bg-warm-ivory/50 hover:bg-warm-ivory"}`} />)}</div>
         </motion.div>
-        <a href="#services" aria-label="Scroll down" className="absolute bottom-8 left-1/2 -translate-x-1/2 text-warm-ivory/80"><ArrowDown className="h-7 w-7" aria-hidden="true" /></a>
+        <a href="#services" aria-label="Scroll down" className="absolute bottom-8 left-1/2 z-[2] -translate-x-1/2 text-warm-ivory/80"><ArrowDown className="h-7 w-7" aria-hidden="true" /></a>
       </section>
 
       <div className="flex flex-col [&>#services]:order-1 [&>#work]:order-2 [&>#why-us]:order-3 [&>section]:order-4">
