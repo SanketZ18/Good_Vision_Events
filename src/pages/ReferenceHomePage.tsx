@@ -4,6 +4,7 @@ import type { LucideIcon } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import { ActionLink } from "@/components/common/Button";
 import { BeforeAfterSlider } from "@/components/sections/BeforeAfterSlider";
+import { VideoStorySection } from "@/components/sections/VideoStorySection";
 import { ROUTES } from "@/lib/routes";
 import { HOMEPAGE_MEDIA } from "@/lib/homepageMedia";
 import { LOCAL_MEDIA } from "@/lib/localMedia";
@@ -265,6 +266,8 @@ export function ReferenceHomePage() {
         <section id="work" className="editorial-container py-28"><div className="flex flex-wrap items-end justify-between gap-6"><div><p className="editorial-kicker">02  -  Portfolio</p><h2 className="mt-4 font-heading text-4xl font-semibold text-royal-maroon md:text-5xl">Our recent work</h2></div><ActionLink to={ROUTES.portfolio} variant="primary" className="mb-4" rightIcon={<ArrowRight className="h-4 w-4" aria-hidden="true" />}>View Full Portfolio</ActionLink></div><div className="mt-12 grid auto-rows-[220px] gap-4 md:grid-cols-3">{HOME_RECENT_WORK.map((project, index) => <a href={ROUTES.portfolio} key={project[0]} className={`group relative overflow-hidden ${index === 0 ? "md:row-span-2" : ""} ${index === 3 ? "md:col-span-2" : ""}`}><img src={refImage(project[4], 900)} alt={project[0]} className="h-full w-full object-cover transition duration-700 group-hover:scale-105" /><div className="absolute inset-0 flex flex-col justify-end bg-[linear-gradient(transparent,rgba(43,7,22,.92))] p-6 opacity-0 transition group-hover:opacity-100"><p className="editorial-kicker !text-warm-peach">{project[1]}</p><p className="mt-1 font-heading text-xl text-warm-ivory">{project[0]}</p><p className="text-sm text-warm-ivory/70">{project[3]}</p></div></a>)}</div></section>
 
         <section className="bg-warm-ivory py-24 text-deep-charcoal md:py-28"><div className="editorial-container grid items-center gap-14 lg:grid-cols-12"><div className="lg:col-span-4"><p className="editorial-kicker">04  -  Transformation</p><h2 className="mt-4 font-heading text-4xl font-semibold text-royal-maroon md:text-5xl">From empty hall to <em className="text-terracotta">grand stage</em></h2><p className="mt-4 text-deep-charcoal/70">Drag the handle to see how we reimagine a blank venue  -  lighting, florals, seating and story.</p></div><div className="lg:col-span-8"><BeforeAfterSlider beforeSrc={HOMEPAGE_MEDIA.transform.before} beforeAlt="Empty event venue" afterSrc={HOMEPAGE_MEDIA.transform.after} afterAlt="Finished event venue" beforeLabel="Before" afterLabel="After" ariaLabel="Compare event venue transformation" /></div></div></section>
+
+        <VideoStorySection />
 
         <HomeTestimonialsSection testimonial={testimonial} testimonialIndex={testimonialIndex} onSelect={setTestimonialIndex} />
 

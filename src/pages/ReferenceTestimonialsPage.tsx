@@ -1,6 +1,5 @@
 import { Star } from "lucide-react";
 import { ReferencePageHero } from "@/components/common/ReferencePageHero";
-import { VideoStorySection } from "@/components/sections/VideoStorySection";
 import { LOCAL_MEDIA } from "@/lib/localMedia";
 import { refImage, REF_TESTIMONIALS } from "@/data/reference";
 
@@ -35,7 +34,6 @@ export function ReferenceTestimonialsPage() {
         ))}
       </section>
 
-      <VideoStorySection />
     </>
   );
 }
