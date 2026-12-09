@@ -7,18 +7,18 @@ import milestoneEleganceImage from "@/assets/images/sr-engineers-and-consultants
 import floralEngagementImage from "@/assets/images/theme-modern-floral.jpg";
 import anniversaryGardenImage from "@/assets/images/images2.jpg";
 import traditionalFamilyImage from "@/assets/images/theme-haldi.jpg";
-import conferencePortfolioImage from "@/assets/images/service-conference-panel.jpg";
-import maharashtrianWeddingImage from "@/assets/images/theme-maharashtrian.jpg";
-import birthdayPortfolioImage from "@/assets/images/portfolio-banquet.jpg";
-import productLaunchPortfolioImage from "@/assets/images/portfolio-reception.jpg";
 import engagementPortfolioImage from "@/assets/images/theme-engagement.jpg";
 import awardsPortfolioImage from "@/assets/images/portfolio-corporate.jpg";
-import retreatPortfolioImage from "@/assets/images/bg3.jpg";
+import retreatPortfolioImage from "@/assets/images/lalit-jakhar-h7nP2FOQIPY-unsplash.jpg";
 import babyShowerPortfolioImage from "@/assets/images/theme-haldi.jpg";
 import brandActivationPortfolioImage from "@/assets/images/anubhav-event-productions-vA7c_aEqKnk-unsplash.jpg";
 import anniversaryPortfolioImage from "@/assets/images/ben-rosett-nYugmV-SY6s-unsplash.jpg";
 import collegePortfolioImage from "@/assets/images/anubhav-event-productions-yfhXPFnP14Y-unsplash.jpg";
 import diwaliPortfolioImage from "@/assets/images/festive-rangoli-diya.jpg";
+import corporateTechConferenceImage from "@/assets/images/323.jpg";
+import traditionalMaharashtrianWeddingImage from "@/assets/images/roshan-pms-2XXQkrL0k-Q-unsplash.jpg";
+import birthdayCelebrationImage from "@/assets/images/bg5.jpeg";
+import productLaunchEventImage from "@/assets/images/al-elmes-ULHxWq8reao-unsplash.jpg";
 
 export const REF_MEDIA = {
   hero: "1519167758481-83f550bb49b3",
@@ -158,10 +158,10 @@ export const REF_PORTFOLIO = [
 ] as const;
 
 const REF_PORTFOLIO_IMAGE_OVERRIDES: Record<string, string> = {
-  "Corporate Tech Conference": conferencePortfolioImage,
-  "Traditional Maharashtrian Wedding": maharashtrianWeddingImage,
-  "50th Birthday Celebration": birthdayPortfolioImage,
-  "Product Launch Event": productLaunchPortfolioImage,
+  "Corporate Tech Conference": corporateTechConferenceImage,
+  "Traditional Maharashtrian Wedding": traditionalMaharashtrianWeddingImage,
+  "50th Birthday Celebration": birthdayCelebrationImage,
+  "Product Launch Event": productLaunchEventImage,
   "Engagement Ceremony": engagementPortfolioImage,
   "Annual Awards Night": awardsPortfolioImage,
   "Team Building Retreat": retreatPortfolioImage,
