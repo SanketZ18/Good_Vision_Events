@@ -4,7 +4,9 @@
     "env": {
       "VITE_ENQUIRY_ENDPOINT": "https://script.google.com/macros/s/AKfycbzTnxIJkgq9sQQEoSSSWEKUQyD7sf-rX_HYYmmwT-X6RuFY_5fYSU1JOU3LYFcNGmKY/exec",
       "VITE_COMPANY_EMAIL": "goodvision.events@gmail.com",
-      "VITE_INSTAGRAM_URL": "https://www.instagram.com/goodvision.events?knvt=MW1iM3Job2J6d3N6ZQ=="
+      "VITE_COMPANY_PHONE": "+91 8530032677",
+      "VITE_INSTAGRAM_URL": "https://www.instagram.com/goodvision.events?knvt=MW1iM3Job2J6d3N6ZQ==",
+      "VITE_WHATSAPP_NUMBER": "918530032677"
     }
   },
   "rewrites": [

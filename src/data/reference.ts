@@ -14,11 +14,11 @@ import babyShowerPortfolioImage from "@/assets/images/theme-haldi.jpg";
 import brandActivationPortfolioImage from "@/assets/images/anubhav-event-productions-vA7c_aEqKnk-unsplash.jpg";
 import anniversaryPortfolioImage from "@/assets/images/ben-rosett-nYugmV-SY6s-unsplash.jpg";
 import collegePortfolioImage from "@/assets/images/anubhav-event-productions-yfhXPFnP14Y-unsplash.jpg";
-import diwaliPortfolioImage from "@/assets/images/festive-rangoli-diya.jpg";
 import corporateTechConferenceImage from "@/assets/images/323.jpg";
 import traditionalMaharashtrianWeddingImage from "@/assets/images/roshan-pms-2XXQkrL0k-Q-unsplash.jpg";
-import birthdayCelebrationImage from "@/assets/images/bg5.jpeg";
-import productLaunchEventImage from "@/assets/images/al-elmes-ULHxWq8reao-unsplash.jpg";
+import birthdayCelebrationImage from "@/assets/images/50.jpeg";
+import productLaunchEventImage from "@/assets/images/PL.jpeg";
+import diwaliCorporatePartyImage from "@/assets/images/HW.jpeg";
 
 export const REF_MEDIA = {
   hero: "1519167758481-83f550bb49b3",
@@ -169,7 +169,7 @@ const REF_PORTFOLIO_IMAGE_OVERRIDES: Record<string, string> = {
   "Brand Pop-Up Experience": brandActivationPortfolioImage,
   "Anniversary Celebration": anniversaryPortfolioImage,
   "College Reunion": collegePortfolioImage,
-  "Diwali Corporate Party": diwaliPortfolioImage,
+  "Diwali Corporate Party": diwaliCorporatePartyImage,
 };
 
 export function portfolioImage(title: string, fallbackId: string) {

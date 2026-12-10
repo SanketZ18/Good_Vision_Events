@@ -6,6 +6,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { useScrollMotion } from "@/hooks/useScrollMotion";
 import { SeoManager } from "@/components/common/SeoManager";
+import { FloatingSocialLinks } from "@/components/layout/FloatingSocialLinks";
 
 export interface PageLayoutProps {
   children: ReactNode;
@@ -44,6 +45,7 @@ export function PageLayout({ children }: PageLayoutProps) {
       </main>
 
       <Footer />
+      <FloatingSocialLinks />
     </div>
   );
 }
