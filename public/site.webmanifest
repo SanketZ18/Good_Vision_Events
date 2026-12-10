@@ -1,20 +1,20 @@
 {
-  "name": "Good Vision Events Management",
-  "short_name": "Good Vision",
+  "name": "Good Vision Event Management",
+  "short_name": "Good Vision Events",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#FCFAF2",
   "theme_color": "#2B0716",
   "icons": [
     {
-      "src": "/icon-192.png",
-      "sizes": "192x192",
+      "src": "/GVlogo.png",
+      "sizes": "809x809",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icon-512.png",
-      "sizes": "512x512",
+      "src": "/GVlogo.png",
+      "sizes": "809x809",
       "type": "image/png",
       "purpose": "any maskable"
     }

@@ -49,13 +49,16 @@ export function SeoManager() {
     document.documentElement.lang = locale;
     setMetaContent('meta[name="description"]', description);
     setMetaContent('meta[property="og:title"]', title);
+    setMetaContent('meta[property="og:site_name"]', BRAND_CONFIG.companyName);
     setMetaContent('meta[property="og:description"]', description);
     setMetaContent('meta[property="og:type"]', "website");
     setMetaContent('meta[property="og:url"]', window.location.href);
+    setMetaContent('meta[property="og:image"]', `${window.location.origin}/GVlogo.png`);
     setMetaContent('meta[property="og:locale"]', locale === "en" ? "en_IN" : `${locale}_IN`);
     setMetaContent('meta[name="twitter:card"]', "summary");
     setMetaContent('meta[name="twitter:title"]', title);
     setMetaContent('meta[name="twitter:description"]', description);
+    setMetaContent('meta[name="twitter:image"]', `${window.location.origin}/GVlogo.png`);
 
     let canonical = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]');
     if (!canonical) {

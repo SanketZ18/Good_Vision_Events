@@ -37,7 +37,7 @@ export function Footer() {
               <p>
                 {t("footer.servingAcross", { region: BRAND_CONFIG.primaryRegion })}{" "}
                 <span className="font-medium text-warm-peach">
-                  {BRAND_CONFIG.serviceCities.join(" â€¢ ")}
+                  {BRAND_CONFIG.serviceCities.join(" \u2022 ")}
                 </span>
               </p>
               <p>

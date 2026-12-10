@@ -870,7 +870,7 @@
       "kicker": "The brand story",
       "title": "A Simple Way to Plan a Special Event",
       "subtitle": "Our approach is clear: understand your needs, plan every detail, and support you on the day.",
-      "paragraphOne": "Good Vision Events Management is framed as a thoughtful planning partner: a team that listens carefully, understands the meaning behind each ritual, and turns many moving parts into one composed celebration.",
+      "paragraphOne": "Good Vision Event Management is framed as a thoughtful planning partner: a team that listens carefully, understands the meaning behind each ritual, and turns many moving parts into one composed celebration.",
       "paragraphTwo": "From the first family conversation to the last guest departure, the experience is designed around clear scope, respectful coordination, and an eye for details that feel personal rather than formulaic.",
       "verificationNote": "Official founders, launch date, operating history, and company milestones will be added only after the company supplies verified information.",
       "imageAlt": "Indian Sangeet-inspired event styling with warm lights and floral stage details",
@@ -1074,14 +1074,14 @@
     }
   },
   "seo": {
-    "home": { "title": "Indian Event Management Across Maharashtra | Good Vision Events Management", "description": "Plan Indian weddings, family celebrations, traditional ceremonies, corporate events, and cultural programmes across Maharashtra." },
-    "about": { "title": "About Us | Good Vision Events Management", "description": "Learn about the event-management approach, mission, vision, values, and team framework for Good Vision Events Management." },
-    "services": { "title": "Services & Packages | Good Vision Events Management", "description": "Explore Indian wedding planning, family functions, corporate events, cultural programmes, production, hospitality, and flexible planning tiers." },
-    "themes": { "title": "Event Themes | Good Vision Events Management", "description": "Browse Maharashtrian, traditional, Haldi, Mehendi, Sangeet, modern, birthday, and corporate event theme concepts." },
-    "portfolio": { "title": "Portfolio | Good Vision Events Management", "description": "Explore sample Indian event concepts, venue transformations, decor details, and celebration planning references." },
-    "testimonials": { "title": "Testimonials | Good Vision Events Management", "description": "View the testimonial layout prepared for approved customer feedback, event context, and authorized media." },
-    "contact": { "title": "Contact Us | Good Vision Events Management", "description": "Share your event requirements for a considered planning conversation across Maharashtra." },
-    "notFound": { "title": "Page Not Found | Good Vision Events Management", "description": "The requested page could not be found. Return to the event-management website homepage." }
+    "home": { "title": "Good Vision Event Management | Indian Event Management Across Maharashtra", "description": "Plan Indian weddings, family celebrations, traditional ceremonies, corporate events, and cultural programmes across Maharashtra." },
+    "about": { "title": "About Us | Good Vision Event Management", "description": "Learn about the event-management approach, mission, vision, values, and team framework for Good Vision Event Management." },
+    "services": { "title": "Services & Packages | Good Vision Event Management", "description": "Explore Indian wedding planning, family functions, corporate events, cultural programmes, production, hospitality, and flexible planning tiers." },
+    "themes": { "title": "Event Themes | Good Vision Event Management", "description": "Browse Maharashtrian, traditional, Haldi, Mehendi, Sangeet, modern, birthday, and corporate event theme concepts." },
+    "portfolio": { "title": "Portfolio | Good Vision Event Management", "description": "Explore sample Indian event concepts, venue transformations, decor details, and celebration planning references." },
+    "testimonials": { "title": "Testimonials | Good Vision Event Management", "description": "View the testimonial layout prepared for approved customer feedback, event context, and authorized media." },
+    "contact": { "title": "Contact Us | Good Vision Event Management", "description": "Share your event requirements for a considered planning conversation across Maharashtra." },
+    "notFound": { "title": "Page Not Found | Good Vision Event Management", "description": "The requested page could not be found. Return to the event-management website homepage." }
   },
   "pages": {
     "home": {
