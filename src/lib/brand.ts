@@ -30,7 +30,7 @@ export const BRAND_CONFIG: BrandConfig = {
   companyName: configuredCompanyName,
   isSamplePlaceholder: false,
   primaryRegion: "Maharashtra",
-  serviceCities: ["Pune", "Mumbai", "Nashik", "Nagpur"],
+  serviceCities: ["Pune", "Jejuri", "Baramati"],
   supportedLanguages: ["en", "mr", "hi"],
   enquiryEndpoint,
   whatsappNumber: envValue(import.meta.env.VITE_WHATSAPP_NUMBER),

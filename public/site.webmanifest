@@ -8,13 +8,13 @@
   "icons": [
     {
       "src": "/GVlogo.png",
-      "sizes": "809x809",
+      "sizes": "1024x1024",
       "type": "image/png",
       "purpose": "any"
     },
     {
       "src": "/GVlogo.png",
-      "sizes": "809x809",
+      "sizes": "1024x1024",
       "type": "image/png",
       "purpose": "any maskable"
     }
