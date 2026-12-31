@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next";
-import brandLogo from "@/assets/images/logo.jpeg";
+import loadingLogo from "@/assets/images/DP_Logo.jpeg";
 import { BRAND_CONFIG } from "@/lib/brand";
 
 export function BrandLoader() {
@@ -18,13 +18,13 @@ export function BrandLoader() {
           className="absolute inset-0 animate-spin rounded-full border-2 border-royal-maroon/12 border-r-terracotta/45 border-t-terracotta motion-reduce:animate-none"
           style={{ animationDuration: "1.35s" }}
         />
-        <span className="relative grid h-[calc(100%-1.125rem)] w-[calc(100%-1.125rem)] place-items-center rounded-full bg-pure-white p-5 shadow-[0_22px_54px_-18px_rgba(43,7,22,0.24)] ring-1 ring-terracotta/30">
+        <span className="relative grid h-[calc(100%-1.125rem)] w-[calc(100%-1.125rem)] place-items-center overflow-hidden rounded-full bg-pure-white shadow-[0_22px_54px_-18px_rgba(43,7,22,0.24)] ring-1 ring-terracotta/30">
           <img
-            src={brandLogo}
+            src={loadingLogo}
             alt={BRAND_CONFIG.companyName}
-            width={1363}
-            height={749}
-            className="max-h-full w-full object-contain"
+            width={1024}
+            height={1024}
+            className="h-full w-full object-cover"
           />
         </span>
       </div>

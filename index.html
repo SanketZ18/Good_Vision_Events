@@ -33,7 +33,7 @@
   <link rel="icon" type="image/png" href="/GVlogo.png" />
   <link rel="apple-touch-icon" href="/GVlogo.png" />
   <link rel="manifest" href="/site.webmanifest" />
-  <link rel="preload" as="image" href="/GVlogo.png" />
+  <link rel="preload" as="image" href="/src/assets/images/DP_Logo.jpeg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -93,8 +93,8 @@
       place-items: center;
       width: calc(100% - 1.125rem);
       height: calc(100% - 1.125rem);
+      overflow: hidden;
       border-radius: 9999px;
-      padding: 1.25rem;
       background-color: #ffffff;
       box-shadow:
         0 22px 54px -18px rgba(43, 7, 22, 0.24),
@@ -105,9 +105,8 @@
     .gv-preloader-logo {
       display: block;
       width: 100%;
-      height: auto;
-      max-height: 100%;
-      object-fit: contain;
+      height: 100%;
+      object-fit: cover;
     }
 
     .gv-preloader-track {
@@ -185,10 +184,10 @@
       <div class="gv-preloader-ring" aria-hidden="true"></div>
       <div class="gv-preloader-medallion">
         <img
-          src="/GVlogo.png"
+          src="/src/assets/images/DP_Logo.jpeg"
           alt="Good Vision Event Management"
-          width="809"
-          height="809"
+          width="1024"
+          height="1024"
           class="gv-preloader-logo"
           fetchpriority="high"
         />
